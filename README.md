@@ -70,7 +70,8 @@ py -m http.server 8765
 - about / privacy 全文翻译 → 改 `i18n.js` 对应 key + `about.html` / `privacy.html` 加 `data-i18n` 属性
 
 ### 改完 push
-- 给 `index.html` / `styles.css` / `app.js` / `data.js` / `i18n.js` / `about.html` / `privacy.html` / `cat/*.html` 里的 `?v=N` 升个号（当前 v30）
+- 给 `index.html` / `styles.css` / `app.js` / `data.js` / `i18n.js` / `about.html` / `privacy.html` / `cat/*.html` 里的 `?v=N` 升个号（当前 v31）。`node _scripts/bump-version.js` 会自动检测当前版本号并 +1（加 `--dry` 只预览不写入）
+- **缓存陷阱**：改了 `styles.css` / `i18n.js` / `app.js` / `data.js` 后**必须**升 `?v=N`，否则浏览器和 CDN 会继续用旧缓存（URL 不变 ⇒ 缓存不失效），线上会看到"改了没生效"的假象
 - 批量升号用 `node _scripts/bump-version.js`；改完跑 `node _scripts/final-check.js` + `node _scripts/check-links.js` 自检
 - commit + push，等 1-2 分钟 GitHub Pages 部署
 
