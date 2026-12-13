@@ -137,6 +137,7 @@
           <span class="cat-emoji">${c.icon}</span>
           <span class="cat-name">${name}</span>
           <span class="cat-count">${list.length}</span>
+          <a class="cat-page-link" href="./cat/${c.id}.html" title="${name} 分类详情页">详情页 →</a>
         </h2>
         <div class="tool-grid"></div>
       `;

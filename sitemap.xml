@@ -1,508 +1,214 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
+  <url>
+    <loc>https://aitools-nav.xyz/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
     <loc>https://aitools-nav.xyz/about.html</loc>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://aitools-nav.xyz/privacy.html</loc>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=chat</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/3d.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=writing</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/agent.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=image</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/audio.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=video</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/browser.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=audio</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/chat.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=code</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/code.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=design</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/data.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=agent</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/design.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=opensource</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/digitalhuman.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=office</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/edu.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=search</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/finance.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=browser</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/gaming.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=translate</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/health.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=edu</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/image.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=data</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/input.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=marketing</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/legal.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=3d</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/marketing.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=world</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/meeting.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=research</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/niche.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=meeting</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/office.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=resume</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/opensource.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=podcast</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/photo.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=photo</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/podcast.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=ppt</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/ppt.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=digitalhuman</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/research.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=input</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/resume.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=gaming</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/search.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=health</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/translate.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=legal</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/video.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=finance</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/weather.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=weather</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/world.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aitools-nav.xyz/?cat=niche</loc>
-    <lastmod>2026-07-26</lastmod>
+    <loc>https://aitools-nav.xyz/cat/writing.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=ChatGPT</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Claude</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Gemini</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Grok</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=DeepSeek</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Kimi</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=%E8%B1%86%E5%8C%85</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=%E6%99%BA%E8%B0%B1%E6%B8%85%E8%A8%80</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Perplexity</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Mistral%20Chat</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Poe</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=HuggingChat</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=You.com</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Copilot</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Le%20Chat</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=%E5%85%83%E5%AE%9D</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=%E7%99%BE%E5%B7%9D</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=MiniMax%20%E6%B5%B7%E8%9E%BA%20AI</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Notion%20AI</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Grammarly</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=%E7%A7%98%E5%A1%94%E5%86%99%E4%BD%9C%E7%8C%AB</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Jasper</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Copy.ai</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Rytr</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Writesonic</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Sudowrite</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Lex</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Hemingway</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Midjourney</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=DALL%C2%B7E%203</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Stable%20Diffusion</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Leonardo.ai</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Adobe%20Firefly</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Ideogram</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Playground%20AI</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Lexica</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Civitai</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=SeaArt</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=GitHub%20Copilot</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Cursor</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Claude%20Code</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Windsurf</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Codeium</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Sora</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Runway</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Pika</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Luma%20Dream%20Machine</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aitools-nav.xyz/?q=Kling</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://aitools-nav.xyz/tools/36020AI20E6B58FE8A788E599A8.html</loc>

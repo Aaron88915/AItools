@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>开源模型工具推荐（38 个） - Open-source Models · AI Nav</title>
+<meta name="description" content="38 个开源模型 AI 工具推荐与对比。开源大模型权重下载、本地部署与微调、推理性能优化、社区支持与文档。" />
+<meta name="keywords" content="开源模型,Open-source Models,AI工具,AI工具推荐,企业自建 AI 能力,数据隐私敏感场景,学术研究" />
+<meta name="author" content="AI Nav 编辑团队" />
+<meta property="og:title" content="开源模型工具推荐（38 个）" />
+<meta property="og:description" content="开源大模型权重下载、本地部署与微调、推理性能优化、社区支持与文档" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://aitools-nav.xyz/cat/opensource.html" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://aitools-nav.xyz/cat/opensource.html" />
+<link rel="icon" type="image/svg+xml" href="../logo.svg?v=29">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SKES4GTDCS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SKES4GTDCS');
+</script>
+<!-- Google AdSense Auto Ads -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6473783239192829"
+        crossorigin="anonymous"></script>
+<style>
+:root { --bg:#0b0d12; --fg:#e8eaf0; --muted:#8a8fa3; --card:#141821; --border:#252a36; --accent:#5b8cff; --cyan:#5b8cff; --good:#4ade80; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--fg); line-height: 1.7; }
+.container { max-width: 860px; margin: 0 auto; padding: 24px 20px 60px; }
+.breadcrumb { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+.breadcrumb a { color: var(--cyan); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.cat-hero { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 26px 30px; margin-bottom: 26px; }
+.cat-emoji { font-size: 34px; line-height: 1; }
+.cat-hero h1 { margin: 8px 0 6px; font-size: 30px; line-height: 1.25; }
+.cat-en { color: var(--cyan); font-size: 15px; font-weight: 500; }
+.cat-count { display: inline-block; margin-top: 12px; padding: 4px 12px; border-radius: 14px; background: rgba(91,140,255,.14); color: var(--cyan); font-size: 13px; font-weight: 600; }
+h2 { font-size: 22px; margin: 34px 0 10px; padding-top: 10px; border-top: 1px solid var(--border); }
+h3 { font-size: 16px; margin: 0 0 6px; }
+p { margin: 10px 0; }
+a { color: var(--cyan); text-decoration: none; }
+a:hover { text-decoration: underline; }
+ul { padding-left: 22px; }
+li { margin: 5px 0; }
+.ctool-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 10px; }
+.ctool { margin: 0; padding: 0; }
+.ctool-link { display: flex; flex-direction: column; gap: 5px; padding: 13px 16px; background: var(--card); border: 1px solid var(--border); border-radius: 8px; text-decoration: none; transition: border-color .15s, background .15s; }
+.ctool-link:hover { border-color: var(--cyan); background: #171c26; }
+.ctool-name { color: var(--cyan); font-weight: 600; font-size: 14px; }
+.ctool-desc { color: var(--muted); font-size: 13px; line-height: 1.55; }
+.pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.pc { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 16px 20px; }
+.pc h3 { margin-bottom: 8px; }
+.pc.good h3 { color: var(--good); }
+.pc.warn h3 { color: #f87171; }
+.pc ul { padding-left: 20px; margin: 0; }
+.rel-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; }
+.rel-list li { margin: 0; padding: 0; }
+.rel-list a { display: block; padding: 8px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 6px; text-decoration: none; color: var(--fg); font-size: 13px; }
+.rel-list a:hover { border-color: var(--cyan); color: var(--cyan); }
+.faq-item { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 16px 20px; margin-bottom: 10px; }
+.faq-item h3 { font-size: 15px; color: var(--fg); margin-bottom: 6px; }
+.faq-item p { margin: 0; color: var(--muted); font-size: 14px; }
+.cta { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--cyan); padding: 18px 22px; border-radius: 0 6px 6px 0; margin: 28px 0; }
+footer { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+footer a { color: var(--cyan); }
+.ad-slot { margin: 36px auto 0; max-width: 860px; padding: 0 20px; min-height: 100px; }
+@media (max-width: 640px) {
+  .pros-cons { grid-template-columns: 1fr; }
+  .cat-hero h1 { font-size: 23px; }
+  .ctool-list { grid-template-columns: 1fr; }
+  .rel-list { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-6473783239192829",
+    enable_page_level_ads: true
+  });
+</script>
+<div class="container">
+<div class="breadcrumb">
+  <a href="../">AI Nav 首页</a> · <span>开源模型</span>
+</div>
+
+<div class="cat-hero">
+  <div class="cat-emoji">🧠</div>
+  <h1>开源模型工具推荐</h1>
+  <div class="cat-en">Open-source Models · AI Tools</div>
+  <span class="cat-count">共 38 个工具</span>
+</div>
+
+<p>开源模型是 AI Nav 32 个分类之一，目前收录了 38 个该方向的工具。开源大模型权重下载、本地部署与微调、推理性能优化、社区支持与文档是这一类工具最常见的能力构成。</p>
+<p>我们把这些工具按实际使用场景做了梳理：企业自建 AI 能力、数据隐私敏感场景、学术研究、定制化 AI 产品，都是这个方向里最典型的需求。下面的每个工具都配有独立详情页，写清了它的核心功能、适用场景、优缺点，以及和其他同类工具的横向对比。</p>
+
+<h2>核心能力构成</h2>
+<ul>
+<li>开源大模型权重下载</li>
+<li>本地部署与微调</li>
+<li>推理性能优化</li>
+<li>社区支持与文档</li>
+</ul>
+
+<h2>适用场景</h2>
+<ul>
+<li>企业自建 AI 能力</li>
+<li>数据隐私敏感场景</li>
+<li>学术研究</li>
+<li>定制化 AI 产品</li>
+</ul>
+
+<h2>全部 38 个开源模型工具</h2>
+<p>点击任一工具可进入它的独立详情页，包含核心功能、适用场景、优缺点分析、4 维评分以及同类替代品对比。</p>
+<ul class="ctool-list">
+      <li class="ctool">
+        <a href="../tools/hugging-face.html" class="ctool-link">
+          <span class="ctool-name">Hugging Face</span>
+          <span class="ctool-desc">开源模型/数据集社区；开源且可自行部署，数据完全自主可控，社区活跃，教程与模板丰富，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/meta-llama.html" class="ctool-link">
+          <span class="ctool-name">Meta Llama</span>
+          <span class="ctool-desc">适合自建 AI 能力与私有化部署。Meta 开源大模型。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/mistral.html" class="ctool-link">
+          <span class="ctool-name">Mistral</span>
+          <span class="ctool-desc">Mistral 开源模型；开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/qwen.html" class="ctool-link">
+          <span class="ctool-name">Qwen</span>
+          <span class="ctool-desc">阿里通义千问开源。适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/DeepSeek20E5BC80E6BA90.html" class="ctool-link">
+          <span class="ctool-name">DeepSeek 开源</span>
+          <span class="ctool-desc">适合自建 AI 能力与私有化部署。DeepSeek 开源模型。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/glm.html" class="ctool-link">
+          <span class="ctool-name">GLM</span>
+          <span class="ctool-desc">智谱 GLM 开源，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/falcon.html" class="ctool-link">
+          <span class="ctool-name">Falcon</span>
+          <span class="ctool-desc">TII 开源大模型，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/gemma.html" class="ctool-link">
+          <span class="ctool-name">Gemma</span>
+          <span class="ctool-desc">Google 开源模型，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/phi-3.html" class="ctool-link">
+          <span class="ctool-name">Phi-3</span>
+          <span class="ctool-desc">微软小型开源，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/yi.html" class="ctool-link">
+          <span class="ctool-name">Yi</span>
+          <span class="ctool-desc">零一万物开源，国产团队出品，中文语境与本土服务适配更好，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/baichuan.html" class="ctool-link">
+          <span class="ctool-name">Baichuan</span>
+          <span class="ctool-desc">百川开源——适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/ollama.html" class="ctool-link">
+          <span class="ctool-name">Ollama</span>
+          <span class="ctool-desc">本地运行开源模型，支持本地部署，敏感数据不出本机，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/lm-studio.html" class="ctool-link">
+          <span class="ctool-name">LM Studio</span>
+          <span class="ctool-desc">本地 LLM 客户端，适合自建 AI 能力与私有化部署，支持本地部署，敏感数据不出本机。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/gpt4all.html" class="ctool-link">
+          <span class="ctool-name">GPT4All</span>
+          <span class="ctool-desc">本地跑模型；支持本地部署，敏感数据不出本机，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/mimo-7b.html" class="ctool-link">
+          <span class="ctool-name">MiMo-7B</span>
+          <span class="ctool-desc">具备多步推理能力，适合复杂问题拆解，开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。小米开源 7B 推理模型。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/mimo-v2-flash.html" class="ctool-link">
+          <span class="ctool-name">MiMo-V2-Flash</span>
+          <span class="ctool-desc">开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。小米 MoE 309B/激活 15B，性价比极高。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/mimo-v2-pro.html" class="ctool-link">
+          <span class="ctool-name">MiMo-V2-Pro</span>
+          <span class="ctool-desc">小米旗舰，万亿参数 + 1M 上下文，适合自建 AI 能力与私有化部署，支持超长上下文，可整本处理书籍或代码库。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/mimo-v2-omni.html" class="ctool-link">
+          <span class="ctool-name">MiMo-V2-Omni</span>
+          <span class="ctool-desc">小米全模态模型（文本/视觉/音频）——支持文本、图片、音频等多模态输入，支持文本、图片、音频、视频的全模态理解，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/mimo-v2-tts.html" class="ctool-link">
+          <span class="ctool-name">MiMo-V2-TTS</span>
+          <span class="ctool-desc">小米端到端语音合成，支持方言+唱歌，适合自建 AI 能力与私有化部署，支持语音识别与语音合成，提供文字转语音能力。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/mimo-v2-5.html" class="ctool-link">
+          <span class="ctool-name">MiMo-V2.5</span>
+          <span class="ctool-desc">开源且可自行部署，数据完全自主可控，能自主规划步骤并调用外部工具完成任务，适合自建 AI 能力与私有化部署。小米 MiMo V2.5 升级版。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/qwen3-max-thinking.html" class="ctool-link">
+          <span class="ctool-name">Qwen3-Max-Thinking</span>
+          <span class="ctool-desc">阿里 Qwen3 旗舰推理模型，具备多步推理能力，适合复杂问题拆解，开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/qwen3-coder-next.html" class="ctool-link">
+          <span class="ctool-name">Qwen3-Coder-Next</span>
+          <span class="ctool-desc">阿里 Qwen3 编程专用 MoE，支持代码生成、解释与重构，开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/qwen3-asr.html" class="ctool-link">
+          <span class="ctool-name">Qwen3-ASR</span>
+          <span class="ctool-desc">阿里 Qwen3 语音识别（52种语言）——支持语音识别与语音合成，开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/qwen3-tts.html" class="ctool-link">
+          <span class="ctool-name">Qwen3-TTS</span>
+          <span class="ctool-desc">阿里 Qwen3 语音生成，支持克隆，支持语音识别与语音合成，开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/qwen-image-2512.html" class="ctool-link">
+          <span class="ctool-name">Qwen-Image-2512</span>
+          <span class="ctool-desc">擅长图像生成与风格化编辑，开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。阿里 Qwen-Image 2512 图像生成。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/z-image.html" class="ctool-link">
+          <span class="ctool-name">Z-Image</span>
+          <span class="ctool-desc">阿里通义 Z-Image 开源绘画，擅长图像生成与风格化编辑，开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/glm-image.html" class="ctool-link">
+          <span class="ctool-name">GLM-Image</span>
+          <span class="ctool-desc">擅长图像生成与风格化编辑，开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。智谱 GLM-Image 图像模型，汉字生成强。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/glm-4-7.html" class="ctool-link">
+          <span class="ctool-name">GLM-4.7</span>
+          <span class="ctool-desc">智谱 GLM-4.7 编码 + Agent，开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/intern-s1-pro.html" class="ctool-link">
+          <span class="ctool-name">Intern-S1-Pro</span>
+          <span class="ctool-desc">上海 AI Lab 万亿科学多模态大模型，适合自建 AI 能力与私有化部署，开源且可自行部署，数据完全自主可控。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/step-3-5-flash.html" class="ctool-link">
+          <span class="ctool-name">Step 3.5 Flash</span>
+          <span class="ctool-desc">具备多步推理能力，适合复杂问题拆解，开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。阶跃星辰开源推理模型，专为 Agent。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/step3-vl-10b.html" class="ctool-link">
+          <span class="ctool-name">Step3-VL-10B</span>
+          <span class="ctool-desc">阶跃星辰开源 10B 多模态模型，支持文本、图片、音频等多模态输入，开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/step-audio-r1-1.html" class="ctool-link">
+          <span class="ctool-name">Step-Audio-R1.1</span>
+          <span class="ctool-desc">阶跃星辰开源语音推理模型；支持语音识别与语音合成，开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/hunyuan-large.html" class="ctool-link">
+          <span class="ctool-name">Hunyuan-Large</span>
+          <span class="ctool-desc">开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。腾讯混元 Large MoE 开源。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/hunyuanimage-3-0.html" class="ctool-link">
+          <span class="ctool-name">HunyuanImage 3.0</span>
+          <span class="ctool-desc">腾讯混元图像 3.0，擅长图像生成与风格化编辑，开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/hunyuan3d-1-0.html" class="ctool-link">
+          <span class="ctool-name">Hunyuan3D-1.0</span>
+          <span class="ctool-desc">腾讯混元 3D 生成大模型——开源且可自行部署，数据完全自主可控，支持三维模型生成与导出，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/tencent-hy-mt1-5.html" class="ctool-link">
+          <span class="ctool-name">Tencent-HY-MT1.5</span>
+          <span class="ctool-desc">腾讯混元翻译模型（33 语种）——开源且可自行部署，数据完全自主可控，支持多语种互译与整篇文档翻译，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/wan-2-1-2-6.html" class="ctool-link">
+          <span class="ctool-name">Wan 2.1 / 2.6</span>
+          <span class="ctool-desc">阿里通义万相视频模型（开源）；支持视频生成、剪辑与后期处理，开源且可自行部署，数据完全自主可控，适合自建 AI 能力与私有化部署。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/kimi-k2-5.html" class="ctool-link">
+          <span class="ctool-name">Kimi K2.5</span>
+          <span class="ctool-desc">开源且可自行部署，数据完全自主可控，能自主规划步骤并调用外部工具完成任务，适合自建 AI 能力与私有化部署。月之暗面 K2.5，Agent 集群。</span>
+        </a>
+      </li>
+</ul>
+
+<h2>选型提示</h2>
+<div class="pros-cons">
+  <div class="pc good">
+    <h3>✓ 主要优势</h3>
+    <ul><li>数据完全自主可控</li><li>无 API 调用成本</li></ul>
+  </div>
+  <div class="pc warn">
+    <h3>△ 需要注意</h3>
+    <ul><li>部署与运维需要技术能力</li><li>硬件成本（GPU）不低</li></ul>
+  </div>
+</div>
+
+<h2>常见问题</h2>
+
+      <div class="faq-item">
+        <h3>有哪些好用的开源模型工具？</h3>
+        <p>我们收录了 38 个开源模型类 AI 工具，覆盖企业自建 AI 能力、数据隐私敏感场景、学术研究等主要场景。每个工具都配了独立详情页，包含核心功能、适用场景、优缺点分析和 4 维评分，可以直接对比后再决定。</p>
+      </div>
+      <div class="faq-item">
+        <h3>开源模型工具怎么选？</h3>
+        <p>建议先看具体场景匹配度：企业自建 AI 能力优先选开源大模型权重下载的工具；数据隐私敏感场景则更看重本地部署与微调。再结合价格档位与是否需要私有化部署（开源类工具适合数据敏感场景），基本能快速缩小到 2-3 个候选。</p>
+      </div>
+      <div class="faq-item">
+        <h3>免费好用的开源模型工具有推荐吗？</h3>
+        <p>有。本目录收录的工具里相当一部分提供可用免费档，中文语境适配较好的国产工具大多无需付费即可完成基础任务。建议先用免费档跑通真实任务，再判断是否值得付费升级。</p>
+      </div>
+      <div class="faq-item">
+        <h3>用开源模型工具需要注意什么？</h3>
+        <p>最常见的三点：部署与运维需要技术能力；硬件成本（GPU）不低。此外 AI 输出都需要人工复核，涉及版权与商用授权的场景务必看清各工具的服务条款。</p>
+      </div>
+
+<h2>相关分类</h2>
+<ul class="rel-list">
+<li><a href="./chat.html" class="cyan">AI 聊天助手</a></li><li><a href="./writing.html" class="cyan">文本 / 写作</a></li><li><a href="./image.html" class="cyan">图像生成</a></li><li><a href="./video.html" class="cyan">视频生成</a></li><li><a href="./audio.html" class="cyan">音频 / 音乐</a></li><li><a href="./code.html" class="cyan">代码开发</a></li><li><a href="./design.html" class="cyan">设计 / UI</a></li><li><a href="./agent.html" class="cyan">AI 智能体</a></li><li><a href="./office.html" class="cyan">办公效率</a></li><li><a href="./search.html" class="cyan">AI 搜索</a></li>
+</ul>
+
+<div class="cta">
+  <strong>还在挑？</strong><br/>
+  回到 <a href="../">AI Nav 首页</a> 可用模糊搜索跨 32 个分类、500+ 个工具检索（中英文 / 拼音 / 缩写 / 关键词容错），也可以查看 <a href="../blog/best-ai-writing-tools-2026.html">深度评测文章</a> 获取选型思路。
+</div>
+
+<footer>
+<p>本页由 AI Nav 编辑团队维护，收录 38 个开源模型 AI 工具。工具信息来自官方公开资料与团队实测，如发现信息过时或想推荐遗漏的工具，欢迎 <a href="../about.html#contact">联系我们</a>。</p>
+<p>© 2026 AI Nav · <a href="../">首页</a> · <a href="../about.html">关于我们</a> · <a href="../privacy.html">隐私政策</a></p>
+</footer>
+</div>
+
+<!-- 底部广告位 -->
+<div class="ad-slot">
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-6473783239192829"
+       data-ad-slot="0000000000"
+       data-ad-format="horizontal"
+       data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+</body>
+</html>

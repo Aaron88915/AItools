@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>代码开发工具推荐（43 个） - Code Development · AI Nav</title>
+<meta name="description" content="43 个代码开发 AI 工具推荐与对比。代码自动补全与生成、Bug 诊断与修复建议、跨文件上下文理解、测试用例自动生成。" />
+<meta name="keywords" content="代码开发,Code Development,AI工具,AI工具推荐,日常开发的效率提升,新语言/框架的快速学习,遗留代码理解与重构" />
+<meta name="author" content="AI Nav 编辑团队" />
+<meta property="og:title" content="代码开发工具推荐（43 个）" />
+<meta property="og:description" content="代码自动补全与生成、Bug 诊断与修复建议、跨文件上下文理解、测试用例自动生成" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://aitools-nav.xyz/cat/code.html" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://aitools-nav.xyz/cat/code.html" />
+<link rel="icon" type="image/svg+xml" href="../logo.svg?v=29">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SKES4GTDCS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SKES4GTDCS');
+</script>
+<!-- Google AdSense Auto Ads -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6473783239192829"
+        crossorigin="anonymous"></script>
+<style>
+:root { --bg:#0b0d12; --fg:#e8eaf0; --muted:#8a8fa3; --card:#141821; --border:#252a36; --accent:#5b8cff; --cyan:#5b8cff; --good:#4ade80; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--fg); line-height: 1.7; }
+.container { max-width: 860px; margin: 0 auto; padding: 24px 20px 60px; }
+.breadcrumb { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+.breadcrumb a { color: var(--cyan); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.cat-hero { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 26px 30px; margin-bottom: 26px; }
+.cat-emoji { font-size: 34px; line-height: 1; }
+.cat-hero h1 { margin: 8px 0 6px; font-size: 30px; line-height: 1.25; }
+.cat-en { color: var(--cyan); font-size: 15px; font-weight: 500; }
+.cat-count { display: inline-block; margin-top: 12px; padding: 4px 12px; border-radius: 14px; background: rgba(91,140,255,.14); color: var(--cyan); font-size: 13px; font-weight: 600; }
+h2 { font-size: 22px; margin: 34px 0 10px; padding-top: 10px; border-top: 1px solid var(--border); }
+h3 { font-size: 16px; margin: 0 0 6px; }
+p { margin: 10px 0; }
+a { color: var(--cyan); text-decoration: none; }
+a:hover { text-decoration: underline; }
+ul { padding-left: 22px; }
+li { margin: 5px 0; }
+.ctool-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 10px; }
+.ctool { margin: 0; padding: 0; }
+.ctool-link { display: flex; flex-direction: column; gap: 5px; padding: 13px 16px; background: var(--card); border: 1px solid var(--border); border-radius: 8px; text-decoration: none; transition: border-color .15s, background .15s; }
+.ctool-link:hover { border-color: var(--cyan); background: #171c26; }
+.ctool-name { color: var(--cyan); font-weight: 600; font-size: 14px; }
+.ctool-desc { color: var(--muted); font-size: 13px; line-height: 1.55; }
+.pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.pc { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 16px 20px; }
+.pc h3 { margin-bottom: 8px; }
+.pc.good h3 { color: var(--good); }
+.pc.warn h3 { color: #f87171; }
+.pc ul { padding-left: 20px; margin: 0; }
+.rel-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; }
+.rel-list li { margin: 0; padding: 0; }
+.rel-list a { display: block; padding: 8px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 6px; text-decoration: none; color: var(--fg); font-size: 13px; }
+.rel-list a:hover { border-color: var(--cyan); color: var(--cyan); }
+.faq-item { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 16px 20px; margin-bottom: 10px; }
+.faq-item h3 { font-size: 15px; color: var(--fg); margin-bottom: 6px; }
+.faq-item p { margin: 0; color: var(--muted); font-size: 14px; }
+.cta { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--cyan); padding: 18px 22px; border-radius: 0 6px 6px 0; margin: 28px 0; }
+footer { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+footer a { color: var(--cyan); }
+.ad-slot { margin: 36px auto 0; max-width: 860px; padding: 0 20px; min-height: 100px; }
+@media (max-width: 640px) {
+  .pros-cons { grid-template-columns: 1fr; }
+  .cat-hero h1 { font-size: 23px; }
+  .ctool-list { grid-template-columns: 1fr; }
+  .rel-list { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-6473783239192829",
+    enable_page_level_ads: true
+  });
+</script>
+<div class="container">
+<div class="breadcrumb">
+  <a href="../">AI Nav 首页</a> · <span>代码开发</span>
+</div>
+
+<div class="cat-hero">
+  <div class="cat-emoji">💻</div>
+  <h1>代码开发工具推荐</h1>
+  <div class="cat-en">Code Development · AI Tools</div>
+  <span class="cat-count">共 43 个工具</span>
+</div>
+
+<p>代码开发是 AI Nav 32 个分类之一，目前收录了 43 个该方向的工具。代码自动补全与生成、Bug 诊断与修复建议、跨文件上下文理解、测试用例自动生成是这一类工具最常见的能力构成。</p>
+<p>我们把这些工具按实际使用场景做了梳理：日常开发的效率提升、新语言/框架的快速学习、遗留代码理解与重构、单元测试与文档生成，都是这个方向里最典型的需求。下面的每个工具都配有独立详情页，写清了它的核心功能、适用场景、优缺点，以及和其他同类工具的横向对比。</p>
+
+<h2>核心能力构成</h2>
+<ul>
+<li>代码自动补全与生成</li>
+<li>Bug 诊断与修复建议</li>
+<li>跨文件上下文理解</li>
+<li>测试用例自动生成</li>
+</ul>
+
+<h2>适用场景</h2>
+<ul>
+<li>日常开发的效率提升</li>
+<li>新语言/框架的快速学习</li>
+<li>遗留代码理解与重构</li>
+<li>单元测试与文档生成</li>
+</ul>
+
+<h2>全部 43 个代码开发工具</h2>
+<p>点击任一工具可进入它的独立详情页，包含核心功能、适用场景、优缺点分析、4 维评分以及同类替代品对比。</p>
+<ul class="ctool-list">
+      <li class="ctool">
+        <a href="../tools/github-copilot.html" class="ctool-link">
+          <span class="ctool-name">GitHub Copilot</span>
+          <span class="ctool-desc">GitHub + OpenAI 的 AI 结对编程，以 IDE 插件形态融入现有开发环境，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/cursor.html" class="ctool-link">
+          <span class="ctool-name">Cursor</span>
+          <span class="ctool-desc">AI 优先的代码编辑器，以 IDE 插件形态融入现有开发环境，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/claude-code.html" class="ctool-link">
+          <span class="ctool-name">Claude Code</span>
+          <span class="ctool-desc">Anthropic 推出的终端 AI 编程，适合日常开发、代码重构与学习新框架，支持代码生成、解释与重构，提供终端界面，适合脚本与流水线集成。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/windsurf.html" class="ctool-link">
+          <span class="ctool-name">Windsurf</span>
+          <span class="ctool-desc">Codeium 推出的 AI IDE，以 IDE 插件形态融入现有开发环境，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/codeium.html" class="ctool-link">
+          <span class="ctool-name">Codeium</span>
+          <span class="ctool-desc">免费 AI 代码补全，提供可直接上手的免费版本，提供实时代码补全与内联建议，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/tabnine.html" class="ctool-link">
+          <span class="ctool-name">Tabnine</span>
+          <span class="ctool-desc">本地 AI 代码补全——支持本地部署，敏感数据不出本机，提供实时代码补全与内联建议，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/replit-ghost.html" class="ctool-link">
+          <span class="ctool-name">Replit Ghost</span>
+          <span class="ctool-desc">Replit AI 编程——适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/v0-dev.html" class="ctool-link">
+          <span class="ctool-name">v0.dev</span>
+          <span class="ctool-desc">Vercel 出品，UI → 代码——可生成界面稿与组件规范，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/bolt-new.html" class="ctool-link">
+          <span class="ctool-name">Bolt.new</span>
+          <span class="ctool-desc">StackBlitz AI 全栈生成——基于网页内容进行分析与总结，可覆盖前端到后端的完整开发链路，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/lovable.html" class="ctool-link">
+          <span class="ctool-name">Lovable</span>
+          <span class="ctool-desc">AI 全栈 Web 生成，适合日常开发、代码重构与学习新框架，基于网页内容进行分析与总结，可覆盖前端到后端的完整开发链路。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/cody.html" class="ctool-link">
+          <span class="ctool-name">Cody</span>
+          <span class="ctool-desc">Sourcegraph AI 编程助手。适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/continue.html" class="ctool-link">
+          <span class="ctool-name">Continue</span>
+          <span class="ctool-desc">开源 AI 编程助手，适合日常开发、代码重构与学习新框架，以 IDE 插件形态融入现有开发环境，开源且可自行部署，数据完全自主可控。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/cline.html" class="ctool-link">
+          <span class="ctool-name">Cline</span>
+          <span class="ctool-desc">VSCode AI 代理——能自主规划步骤并调用外部工具完成任务，以 VS Code 插件形态融入现有开发环境，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/phind.html" class="ctool-link">
+          <span class="ctool-name">Phind</span>
+          <span class="ctool-desc">面向开发者的 AI 搜索，适合日常开发、代码重构与学习新框架，为开发者提供工程化协作能力，提供带来源的答案式搜索。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/marsx.html" class="ctool-link">
+          <span class="ctool-name">MarsX</span>
+          <span class="ctool-desc">AI 应用生成。提供可直接使用的成品应用，零代码搭建，无需写一行程序，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/devin.html" class="ctool-link">
+          <span class="ctool-name">Devin</span>
+          <span class="ctool-desc">Cognition 推出的 AI 软件工程师；能自主规划步骤并调用外部工具完成任务，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/E9809AE4B989E781B5E7A081.html" class="ctool-link">
+          <span class="ctool-name">通义灵码</span>
+          <span class="ctool-desc">阿里 AI 编程助手。国产团队出品，中文语境与本土服务适配更好，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/codegeex.html" class="ctool-link">
+          <span class="ctool-name">CodeGeeX</span>
+          <span class="ctool-desc">智谱 AI 编程，国产团队出品，中文语境与本土服务适配更好，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/E8B186E58C8520MarsCode.html" class="ctool-link">
+          <span class="ctool-name">豆包 MarsCode</span>
+          <span class="ctool-desc">字节 AI 编程——国产团队出品，中文语境与本土服务适配更好，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/trae.html" class="ctool-link">
+          <span class="ctool-name">TRAE</span>
+          <span class="ctool-desc">以 IDE 插件形态融入现有开发环境，国产团队出品，中文语境与本土服务适配更好，适合日常开发、代码重构与学习新框架。字节 AI 原生 IDE（中文友好）。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/codebuddy.html" class="ctool-link">
+          <span class="ctool-name">Codebuddy</span>
+          <span class="ctool-desc">腾讯云 Codebuddy，氛围编程 + MCP 生态，国产团队出品，中文语境与本土服务适配更好，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/E7A792E59392.html" class="ctool-link">
+          <span class="ctool-name">秒哒</span>
+          <span class="ctool-desc">百度秒哒，一句话生成应用；零代码搭建，无需写一行程序，国产团队出品，中文语境与本土服务适配更好，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/antigravity.html" class="ctool-link">
+          <span class="ctool-name">Antigravity</span>
+          <span class="ctool-desc">谷歌 AI IDE，可白嫖 Gemini/Claude；以 IDE 插件形态融入现有开发环境，提供可直接上手的免费版本，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/codex.html" class="ctool-link">
+          <span class="ctool-name">Codex</span>
+          <span class="ctool-desc">OpenAI Codex 编程模型，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/gemini-cli.html" class="ctool-link">
+          <span class="ctool-name">Gemini CLI</span>
+          <span class="ctool-desc">谷歌 Gemini 命令行编程，适合日常开发、代码重构与学习新框架，提供命令行界面，适合脚本与流水线集成。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/glm-coding.html" class="ctool-link">
+          <span class="ctool-name">GLM Coding</span>
+          <span class="ctool-desc">智谱 GLM Coding Plan，国产团队出品，中文语境与本土服务适配更好，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/E69687E5BF83E5BFABE7A081.html" class="ctool-link">
+          <span class="ctool-name">文心快码</span>
+          <span class="ctool-desc">百度文心快码 Comate，国产团队出品，中文语境与本土服务适配更好，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/E5BFABE9A9AC.html" class="ctool-link">
+          <span class="ctool-name">快马</span>
+          <span class="ctool-desc">国产 AI 编程平台（自然语言生成项目），适合日常开发、代码重构与学习新框架，支持代码生成、解释与重构，国产团队出品，中文语境与本土服务适配更好。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/kimi-code.html" class="ctool-link">
+          <span class="ctool-name">Kimi Code</span>
+          <span class="ctool-desc">Kimi 编程 IDE，适合日常开发、代码重构与学习新框架，国产团队出品，中文语境与本土服务适配更好。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/blackbox-ai.html" class="ctool-link">
+          <span class="ctool-name">Blackbox AI</span>
+          <span class="ctool-desc">AI 代码补全 + 搜索，支持代码生成、解释与重构，提供带来源的答案式搜索，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/roo-code.html" class="ctool-link">
+          <span class="ctool-name">Roo Code</span>
+          <span class="ctool-desc">VSCode 开源 AI 编程代理，能自主规划步骤并调用外部工具完成任务，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/kilocode.html" class="ctool-link">
+          <span class="ctool-name">KiloCode</span>
+          <span class="ctool-desc">能自主规划步骤并调用外部工具完成任务，提供可直接上手的免费版本，适合日常开发、代码重构与学习新框架。AI 编程代理（免费模型）。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/kiro.html" class="ctool-link">
+          <span class="ctool-name">Kiro</span>
+          <span class="ctool-desc">AWS AI IDE。以 IDE 插件形态融入现有开发环境，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/zed.html" class="ctool-link">
+          <span class="ctool-name">Zed</span>
+          <span class="ctool-desc">Atom 团队高性能 AI 编辑器。推理速度与并发表现优秀，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/replit.html" class="ctool-link">
+          <span class="ctool-name">Replit</span>
+          <span class="ctool-desc">Replit 云端 IDE + Ghostwriter；以 IDE 插件形态融入现有开发环境，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/sourcegraph.html" class="ctool-link">
+          <span class="ctool-name">Sourcegraph</span>
+          <span class="ctool-desc">代码智能搜索 + Cody，适合日常开发、代码重构与学习新框架，支持跨仓库的语义化代码检索。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/aider.html" class="ctool-link">
+          <span class="ctool-name">Aider</span>
+          <span class="ctool-desc">开源终端 AI 编程助手——开源且可自行部署，数据完全自主可控，提供终端界面，适合脚本与流水线集成，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/jetbrains-ai.html" class="ctool-link">
+          <span class="ctool-name">JetBrains AI</span>
+          <span class="ctool-desc">以 IDE 插件形态融入现有开发环境，适合日常开发、代码重构与学习新框架。JetBrains IDE 内置 AI。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/augment-code.html" class="ctool-link">
+          <span class="ctool-name">Augment Code</span>
+          <span class="ctool-desc">企业级 AI 编程；以 IDE 插件形态融入现有开发环境，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/codex-cli.html" class="ctool-link">
+          <span class="ctool-name">Codex CLI</span>
+          <span class="ctool-desc">OpenAI Codex 命令行版。提供命令行界面，适合脚本与流水线集成，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/opencode.html" class="ctool-link">
+          <span class="ctool-name">OpenCode</span>
+          <span class="ctool-desc">开源终端 AI Agent——开源且可自行部署，数据完全自主可控，提供终端界面，适合脚本与流水线集成，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/pythagora.html" class="ctool-link">
+          <span class="ctool-name">Pythagora</span>
+          <span class="ctool-desc">AI 全栈开发（14 个 Agent），适合日常开发、代码重构与学习新框架，能自主规划步骤并调用外部工具完成任务，可覆盖前端到后端的完整开发链路。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/softgen.html" class="ctool-link">
+          <span class="ctool-name">SoftGen</span>
+          <span class="ctool-desc">AI 全栈 Web 应用生成；可覆盖前端到后端的完整开发链路，基于网页内容进行分析与总结，适合日常开发、代码重构与学习新框架。</span>
+        </a>
+      </li>
+</ul>
+
+<h2>选型提示</h2>
+<div class="pros-cons">
+  <div class="pc good">
+    <h3>✓ 主要优势</h3>
+    <ul><li>主流 IDE 集成度高</li><li>对个人/小团队免费方案丰富</li></ul>
+  </div>
+  <div class="pc warn">
+    <h3>△ 需要注意</h3>
+    <ul><li>复杂业务逻辑仍需人工设计</li><li>生成的代码需要严格 review</li></ul>
+  </div>
+</div>
+
+<h2>常见问题</h2>
+
+      <div class="faq-item">
+        <h3>有哪些好用的代码开发工具？</h3>
+        <p>我们收录了 43 个代码开发类 AI 工具，覆盖日常开发的效率提升、新语言/框架的快速学习、遗留代码理解与重构等主要场景。每个工具都配了独立详情页，包含核心功能、适用场景、优缺点分析和 4 维评分，可以直接对比后再决定。</p>
+      </div>
+      <div class="faq-item">
+        <h3>代码开发工具怎么选？</h3>
+        <p>建议先看具体场景匹配度：日常开发的效率提升优先选代码自动补全与生成的工具；新语言/框架的快速学习则更看重Bug 诊断与修复建议。再结合价格档位与是否需要私有化部署（开源类工具适合数据敏感场景），基本能快速缩小到 2-3 个候选。</p>
+      </div>
+      <div class="faq-item">
+        <h3>免费好用的代码开发工具有推荐吗？</h3>
+        <p>有。本目录收录的工具里相当一部分提供可用免费档，中文语境适配较好的国产工具大多无需付费即可完成基础任务。建议先用免费档跑通真实任务，再判断是否值得付费升级。</p>
+      </div>
+      <div class="faq-item">
+        <h3>用代码开发工具需要注意什么？</h3>
+        <p>最常见的三点：复杂业务逻辑仍需人工设计；生成的代码需要严格 review。此外 AI 输出都需要人工复核，涉及版权与商用授权的场景务必看清各工具的服务条款。</p>
+      </div>
+
+<h2>相关分类</h2>
+<ul class="rel-list">
+<li><a href="./chat.html" class="cyan">AI 聊天助手</a></li><li><a href="./writing.html" class="cyan">文本 / 写作</a></li><li><a href="./image.html" class="cyan">图像生成</a></li><li><a href="./video.html" class="cyan">视频生成</a></li><li><a href="./audio.html" class="cyan">音频 / 音乐</a></li><li><a href="./design.html" class="cyan">设计 / UI</a></li><li><a href="./agent.html" class="cyan">AI 智能体</a></li><li><a href="./opensource.html" class="cyan">开源模型</a></li><li><a href="./office.html" class="cyan">办公效率</a></li><li><a href="./search.html" class="cyan">AI 搜索</a></li>
+</ul>
+
+<div class="cta">
+  <strong>还在挑？</strong><br/>
+  回到 <a href="../">AI Nav 首页</a> 可用模糊搜索跨 32 个分类、500+ 个工具检索（中英文 / 拼音 / 缩写 / 关键词容错），也可以查看 <a href="../blog/best-ai-writing-tools-2026.html">深度评测文章</a> 获取选型思路。
+</div>
+
+<footer>
+<p>本页由 AI Nav 编辑团队维护，收录 43 个代码开发 AI 工具。工具信息来自官方公开资料与团队实测，如发现信息过时或想推荐遗漏的工具，欢迎 <a href="../about.html#contact">联系我们</a>。</p>
+<p>© 2026 AI Nav · <a href="../">首页</a> · <a href="../about.html">关于我们</a> · <a href="../privacy.html">隐私政策</a></p>
+</footer>
+</div>
+
+<!-- 底部广告位 -->
+<div class="ad-slot">
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-6473783239192829"
+       data-ad-slot="0000000000"
+       data-ad-format="horizontal"
+       data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+</body>
+</html>

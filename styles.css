@@ -919,3 +919,19 @@ body[data-fast-scrolling] * {
 }
 .about-header .header-right { gap: 0; }
 
+/* v29: 分类标题旁的"详情页"链接 */
+.cat-page-link {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-2);
+  text-decoration: none;
+  white-space: nowrap;
+  opacity: .7;
+  transition: color .15s, opacity .15s;
+}
+.cat-page-link:hover {
+  color: var(--c-cyan);
+  opacity: 1;
+  text-decoration: none;
+}

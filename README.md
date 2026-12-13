@@ -28,6 +28,7 @@ ai-nav/
 ├── i18n.js           # 中英字典 + 32 分类翻译 + 自动检测
 ├── app.js            # 渲染 + 搜索 + 分类筛选 + langchange 监听
 ├── data.js           # 532 工具 + 32 分类（每条含 desc + descEn）
+├── cat/              # 32 个分类独立页（/cat/<id>.html）
 ├── logo.svg          # 神经网络 logo
 ├── sitemap.xml       # 85 URL（首页 + about + privacy + 32 分类 + 50 工具）
 ├── robots.txt        # 允许全站收录

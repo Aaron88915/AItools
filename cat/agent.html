@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI 智能体工具推荐（43 个） - AI Agents · AI Nav</title>
+<meta name="description" content="43 个AI 智能体 AI 工具推荐与对比。自主任务规划与执行、多工具调用与 API 集成、长期记忆与上下文管理、多 Agent 协作与角色分工。" />
+<meta name="keywords" content="AI 智能体,AI Agents,AI工具,AI工具推荐,复杂研究任务的自动化,数据处理 pipeline,个人/团队数字员工" />
+<meta name="author" content="AI Nav 编辑团队" />
+<meta property="og:title" content="AI 智能体工具推荐（43 个）" />
+<meta property="og:description" content="自主任务规划与执行、多工具调用与 API 集成、长期记忆与上下文管理、多 Agent 协作与角色分工" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://aitools-nav.xyz/cat/agent.html" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://aitools-nav.xyz/cat/agent.html" />
+<link rel="icon" type="image/svg+xml" href="../logo.svg?v=29">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SKES4GTDCS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SKES4GTDCS');
+</script>
+<!-- Google AdSense Auto Ads -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6473783239192829"
+        crossorigin="anonymous"></script>
+<style>
+:root { --bg:#0b0d12; --fg:#e8eaf0; --muted:#8a8fa3; --card:#141821; --border:#252a36; --accent:#5b8cff; --cyan:#5b8cff; --good:#4ade80; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--fg); line-height: 1.7; }
+.container { max-width: 860px; margin: 0 auto; padding: 24px 20px 60px; }
+.breadcrumb { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+.breadcrumb a { color: var(--cyan); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.cat-hero { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 26px 30px; margin-bottom: 26px; }
+.cat-emoji { font-size: 34px; line-height: 1; }
+.cat-hero h1 { margin: 8px 0 6px; font-size: 30px; line-height: 1.25; }
+.cat-en { color: var(--cyan); font-size: 15px; font-weight: 500; }
+.cat-count { display: inline-block; margin-top: 12px; padding: 4px 12px; border-radius: 14px; background: rgba(91,140,255,.14); color: var(--cyan); font-size: 13px; font-weight: 600; }
+h2 { font-size: 22px; margin: 34px 0 10px; padding-top: 10px; border-top: 1px solid var(--border); }
+h3 { font-size: 16px; margin: 0 0 6px; }
+p { margin: 10px 0; }
+a { color: var(--cyan); text-decoration: none; }
+a:hover { text-decoration: underline; }
+ul { padding-left: 22px; }
+li { margin: 5px 0; }
+.ctool-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 10px; }
+.ctool { margin: 0; padding: 0; }
+.ctool-link { display: flex; flex-direction: column; gap: 5px; padding: 13px 16px; background: var(--card); border: 1px solid var(--border); border-radius: 8px; text-decoration: none; transition: border-color .15s, background .15s; }
+.ctool-link:hover { border-color: var(--cyan); background: #171c26; }
+.ctool-name { color: var(--cyan); font-weight: 600; font-size: 14px; }
+.ctool-desc { color: var(--muted); font-size: 13px; line-height: 1.55; }
+.pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.pc { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 16px 20px; }
+.pc h3 { margin-bottom: 8px; }
+.pc.good h3 { color: var(--good); }
+.pc.warn h3 { color: #f87171; }
+.pc ul { padding-left: 20px; margin: 0; }
+.rel-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; }
+.rel-list li { margin: 0; padding: 0; }
+.rel-list a { display: block; padding: 8px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 6px; text-decoration: none; color: var(--fg); font-size: 13px; }
+.rel-list a:hover { border-color: var(--cyan); color: var(--cyan); }
+.faq-item { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 16px 20px; margin-bottom: 10px; }
+.faq-item h3 { font-size: 15px; color: var(--fg); margin-bottom: 6px; }
+.faq-item p { margin: 0; color: var(--muted); font-size: 14px; }
+.cta { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--cyan); padding: 18px 22px; border-radius: 0 6px 6px 0; margin: 28px 0; }
+footer { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+footer a { color: var(--cyan); }
+.ad-slot { margin: 36px auto 0; max-width: 860px; padding: 0 20px; min-height: 100px; }
+@media (max-width: 640px) {
+  .pros-cons { grid-template-columns: 1fr; }
+  .cat-hero h1 { font-size: 23px; }
+  .ctool-list { grid-template-columns: 1fr; }
+  .rel-list { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-6473783239192829",
+    enable_page_level_ads: true
+  });
+</script>
+<div class="container">
+<div class="breadcrumb">
+  <a href="../">AI Nav 首页</a> · <span>AI 智能体</span>
+</div>
+
+<div class="cat-hero">
+  <div class="cat-emoji">🤖</div>
+  <h1>AI 智能体工具推荐</h1>
+  <div class="cat-en">AI Agents · AI Tools</div>
+  <span class="cat-count">共 43 个工具</span>
+</div>
+
+<p>AI 智能体是 AI Nav 32 个分类之一，目前收录了 43 个该方向的工具。自主任务规划与执行、多工具调用与 API 集成、长期记忆与上下文管理、多 Agent 协作与角色分工是这一类工具最常见的能力构成。</p>
+<p>我们把这些工具按实际使用场景做了梳理：复杂研究任务的自动化、数据处理 pipeline、个人/团队数字员工、端到端业务流程，都是这个方向里最典型的需求。下面的每个工具都配有独立详情页，写清了它的核心功能、适用场景、优缺点，以及和其他同类工具的横向对比。</p>
+
+<h2>核心能力构成</h2>
+<ul>
+<li>自主任务规划与执行</li>
+<li>多工具调用与 API 集成</li>
+<li>长期记忆与上下文管理</li>
+<li>多 Agent 协作与角色分工</li>
+</ul>
+
+<h2>适用场景</h2>
+<ul>
+<li>复杂研究任务的自动化</li>
+<li>数据处理 pipeline</li>
+<li>个人/团队数字员工</li>
+<li>端到端业务流程</li>
+</ul>
+
+<h2>全部 43 个AI 智能体工具</h2>
+<p>点击任一工具可进入它的独立详情页，包含核心功能、适用场景、优缺点分析、4 维评分以及同类替代品对比。</p>
+<ul class="ctool-list">
+      <li class="ctool">
+        <a href="../tools/autogpt.html" class="ctool-link">
+          <span class="ctool-name">AutoGPT</span>
+          <span class="ctool-desc">开源自主 Agent 鼻祖，能自主规划步骤并调用外部工具完成任务，开源且可自行部署，数据完全自主可控，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/agentgpt.html" class="ctool-link">
+          <span class="ctool-name">AgentGPT</span>
+          <span class="ctool-desc">浏览器里跑 Agent，能自主规划步骤并调用外部工具完成任务，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/babyagi.html" class="ctool-link">
+          <span class="ctool-name">BabyAGI</span>
+          <span class="ctool-desc">经典任务循环 Agent，适合复杂任务自动化与流程编排，开源且可自行部署，数据完全自主可控，能自主规划步骤并调用外部工具完成任务。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/crewai.html" class="ctool-link">
+          <span class="ctool-name">CrewAI</span>
+          <span class="ctool-desc">多 Agent 协作框架——支持多人实时协作与评论，能自主规划步骤并调用外部工具完成任务，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/langgraph.html" class="ctool-link">
+          <span class="ctool-name">LangGraph</span>
+          <span class="ctool-desc">能自主规划步骤并调用外部工具完成任务，适合复杂任务自动化与流程编排。LangChain 推出的 Agent 框架。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/n8n.html" class="ctool-link">
+          <span class="ctool-name">n8n</span>
+          <span class="ctool-desc">支持搭建可复用的多步骤工作流，支持把重复流程自动化处理，适合复杂任务自动化与流程编排。工作流 + AI 自动化。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/flowise.html" class="ctool-link">
+          <span class="ctool-name">Flowise</span>
+          <span class="ctool-desc">可视化 LLM 编排。自动生成图表与可视化看板，支持多智能体之间的分工与编排，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/dust.html" class="ctool-link">
+          <span class="ctool-name">Dust</span>
+          <span class="ctool-desc">可定制 AI 助手平台，定位为日常使用的通用助手，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/fixpoint.html" class="ctool-link">
+          <span class="ctool-name">Fixpoint</span>
+          <span class="ctool-desc">企业 AI 助手——适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/devin.html" class="ctool-link">
+          <span class="ctool-name">Devin</span>
+          <span class="ctool-desc">Cognition AI 软件工程师；能自主规划步骤并调用外部工具完成任务，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/skywork.html" class="ctool-link">
+          <span class="ctool-name">Skywork</span>
+          <span class="ctool-desc">昆仑万维 Skywork Agent；能自主规划步骤并调用外部工具完成任务，国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/dify.html" class="ctool-link">
+          <span class="ctool-name">Dify</span>
+          <span class="ctool-desc">开源且可自行部署，数据完全自主可控，支持多智能体之间的分工与编排，适合复杂任务自动化与流程编排。开源 LLM 应用开发平台。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/fastgpt.html" class="ctool-link">
+          <span class="ctool-name">FastGPT</span>
+          <span class="ctool-desc">国产开源 Agent 知识库平台——国产团队出品，中文语境与本土服务适配更好，开源且可自行部署，数据完全自主可控，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/kimi-agent.html" class="ctool-link">
+          <span class="ctool-name">Kimi Agent</span>
+          <span class="ctool-desc">Kimi 深度研究 + Agent。支持多轮联网深挖并输出结构化调研报告，国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/kimi-ok-computer.html" class="ctool-link">
+          <span class="ctool-name">Kimi ok Computer</span>
+          <span class="ctool-desc">Kimi 一键生成应用/PPT，适合复杂任务自动化与流程编排，国产团队出品，中文语境与本土服务适配更好，提供可直接使用的成品应用。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/Skywork20E6A18CE99DA2E78988.html" class="ctool-link">
+          <span class="ctool-name">Skywork 桌面版</span>
+          <span class="ctool-desc">国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。昆仑天工 Skywork 桌面 AI Agent。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/Skywork20E7BD91E9A1B5E78988.html" class="ctool-link">
+          <span class="ctool-name">Skywork 网页版</span>
+          <span class="ctool-desc">国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。Skywork 网页版。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/claude-cowork.html" class="ctool-link">
+          <span class="ctool-name">Claude Cowork</span>
+          <span class="ctool-desc">Anthropic Claude Cowork，桌面 Agent。适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/openclaw.html" class="ctool-link">
+          <span class="ctool-name">OpenClaw</span>
+          <span class="ctool-desc">开源 AI 助手网关（WhatsApp/Telegram），能自主规划步骤并调用外部工具完成任务，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/autoglm.html" class="ctool-link">
+          <span class="ctool-name">AutoGLM</span>
+          <span class="ctool-desc">智谱 AI 手机 Agent。能自主规划步骤并调用外部工具完成任务，国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/step-agent.html" class="ctool-link">
+          <span class="ctool-name">Step Agent</span>
+          <span class="ctool-desc">阶跃星辰 Step-GUI 端侧 Agent，适合复杂任务自动化与流程编排，国产团队出品，中文语境与本土服务适配更好，能自主规划步骤并调用外部工具完成任务。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/mistral-agents.html" class="ctool-link">
+          <span class="ctool-name">Mistral Agents</span>
+          <span class="ctool-desc">能自主规划步骤并调用外部工具完成任务，适合复杂任务自动化与流程编排。Mistral 智能体平台。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/manus.html" class="ctool-link">
+          <span class="ctool-name">Manus</span>
+          <span class="ctool-desc">通用 AI Agent，能自主规划步骤并调用外部工具完成任务，能力覆盖面广，适合多种任务，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/bolt-new.html" class="ctool-link">
+          <span class="ctool-name">Bolt.new</span>
+          <span class="ctool-desc">StackBlitz AI 全栈生成——基于网页内容进行分析与总结，可覆盖前端到后端的完整开发链路，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/lovable.html" class="ctool-link">
+          <span class="ctool-name">Lovable</span>
+          <span class="ctool-desc">AI 全栈 Web 生成，适合复杂任务自动化与流程编排，基于网页内容进行分析与总结，可覆盖前端到后端的完整开发链路。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/E9A39EE4B9A620aily.html" class="ctool-link">
+          <span class="ctool-name">飞书 aily</span>
+          <span class="ctool-desc">飞书 AI 同事，主动跟进 + 团队共享智能体，适合复杂任务自动化与流程编排，国产团队出品，中文语境与本土服务适配更好，提供团队空间与权限管理。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/lobsterai.html" class="ctool-link">
+          <span class="ctool-name">LobsterAI</span>
+          <span class="ctool-desc">网易有道龙虾，国内首个开源桌面级 Agent。国产团队出品，中文语境与本土服务适配更好，开源且可自行部署，数据完全自主可控，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/autoclaw.html" class="ctool-link">
+          <span class="ctool-name">AutoClaw</span>
+          <span class="ctool-desc">智谱本地桌面 Agent，浏览器自动化；国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/qclaw.html" class="ctool-link">
+          <span class="ctool-name">QClaw</span>
+          <span class="ctool-desc">腾讯电脑管家桌面 Agent；国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/easyclaw.html" class="ctool-link">
+          <span class="ctool-name">EasyClaw</span>
+          <span class="ctool-desc">猎豹移动轻量桌面 Agent——国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/qoderwork.html" class="ctool-link">
+          <span class="ctool-name">QoderWork</span>
+          <span class="ctool-desc">阿里 Qoder 桌面 AI 工作台，国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/arkclaw.html" class="ctool-link">
+          <span class="ctool-name">ArkClaw</span>
+          <span class="ctool-desc">字节火山云端 OpenClaw 一键部署——国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/E9A39EE4B9A6E7A792E690AD.html" class="ctool-link">
+          <span class="ctool-name">飞书秒搭</span>
+          <span class="ctool-desc">飞书 OpenClaw 部署平台。国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/maxclaw.html" class="ctool-link">
+          <span class="ctool-name">MaxClaw</span>
+          <span class="ctool-desc">MiniMax 云端 OpenClaw 平台。国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/kimi-claw.html" class="ctool-link">
+          <span class="ctool-name">Kimi Claw</span>
+          <span class="ctool-desc">Kimi 云端 OpenClaw 部署，适合复杂任务自动化与流程编排，国产团队出品，中文语境与本土服务适配更好。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/astronclaw.html" class="ctool-link">
+          <span class="ctool-name">AstronClaw</span>
+          <span class="ctool-desc">国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。科大讯飞云端 Agent 平台。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/E7858EE89B8BE699BAE883BDE4BD93.html" class="ctool-link">
+          <span class="ctool-name">煎蛋智能体</span>
+          <span class="ctool-desc">零代码企业级 AI 智能体平台——国产团队出品，中文语境与本土服务适配更好，零代码搭建，无需写一行程序，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/astron-agent.html" class="ctool-link">
+          <span class="ctool-name">Astron Agent</span>
+          <span class="ctool-desc">科大讯飞 AstronClaw 全栈国产化平台，国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/E79B98E58FA420AI20Agent.html" class="ctool-link">
+          <span class="ctool-name">盘古 AI Agent</span>
+          <span class="ctool-desc">华为盘古工业级 AI Agent——国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/E9809AE4B989E58D83E997AE20Agent.html" class="ctool-link">
+          <span class="ctool-name">通义千问 Agent</span>
+          <span class="ctool-desc">阿里通义千问电商内容 Agent。国产团队出品，中文语境与本土服务适配更好，适合电商商品页与详情页文案，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/E8B186E58C85E4BC81E4B89A20Agent.html" class="ctool-link">
+          <span class="ctool-name">豆包企业 Agent</span>
+          <span class="ctool-desc">字节豆包企业版轻量 Agent，适合复杂任务自动化与流程编排，国产团队出品，中文语境与本土服务适配更好。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/agentbox.html" class="ctool-link">
+          <span class="ctool-name">AgentBox</span>
+          <span class="ctool-desc">星环科技企业智能体开发平台；国产团队出品，中文语境与本土服务适配更好，面向软件开发的日常协作与工程化场景，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+      <li class="ctool">
+        <a href="../tools/ai-agentforce.html" class="ctool-link">
+          <span class="ctool-name">AI-Agentforce</span>
+          <span class="ctool-desc">迈富时企业级智能体中台。国产团队出品，中文语境与本土服务适配更好，适合复杂任务自动化与流程编排。</span>
+        </a>
+      </li>
+</ul>
+
+<h2>选型提示</h2>
+<div class="pros-cons">
+  <div class="pc good">
+    <h3>✓ 主要优势</h3>
+    <ul><li>能完成过去需要多步手动的工作</li><li>可定制业务专属 Agent</li></ul>
+  </div>
+  <div class="pc warn">
+    <h3>△ 需要注意</h3>
+    <ul><li>执行稳定性需要监控</li><li>成本（API 调用）可能很高</li></ul>
+  </div>
+</div>
+
+<h2>常见问题</h2>
+
+      <div class="faq-item">
+        <h3>有哪些好用的AI 智能体工具？</h3>
+        <p>我们收录了 43 个AI 智能体类 AI 工具，覆盖复杂研究任务的自动化、数据处理 pipeline、个人/团队数字员工等主要场景。每个工具都配了独立详情页，包含核心功能、适用场景、优缺点分析和 4 维评分，可以直接对比后再决定。</p>
+      </div>
+      <div class="faq-item">
+        <h3>AI 智能体工具怎么选？</h3>
+        <p>建议先看具体场景匹配度：复杂研究任务的自动化优先选自主任务规划与执行的工具；数据处理 pipeline则更看重多工具调用与 API 集成。再结合价格档位与是否需要私有化部署（开源类工具适合数据敏感场景），基本能快速缩小到 2-3 个候选。</p>
+      </div>
+      <div class="faq-item">
+        <h3>免费好用的AI 智能体工具有推荐吗？</h3>
+        <p>有。本目录收录的工具里相当一部分提供可用免费档，中文语境适配较好的国产工具大多无需付费即可完成基础任务。建议先用免费档跑通真实任务，再判断是否值得付费升级。</p>
+      </div>
+      <div class="faq-item">
+        <h3>用AI 智能体工具需要注意什么？</h3>
+        <p>最常见的三点：执行稳定性需要监控；成本（API 调用）可能很高。此外 AI 输出都需要人工复核，涉及版权与商用授权的场景务必看清各工具的服务条款。</p>
+      </div>
+
+<h2>相关分类</h2>
+<ul class="rel-list">
+<li><a href="./chat.html" class="cyan">AI 聊天助手</a></li><li><a href="./writing.html" class="cyan">文本 / 写作</a></li><li><a href="./image.html" class="cyan">图像生成</a></li><li><a href="./video.html" class="cyan">视频生成</a></li><li><a href="./audio.html" class="cyan">音频 / 音乐</a></li><li><a href="./code.html" class="cyan">代码开发</a></li><li><a href="./design.html" class="cyan">设计 / UI</a></li><li><a href="./opensource.html" class="cyan">开源模型</a></li><li><a href="./office.html" class="cyan">办公效率</a></li><li><a href="./search.html" class="cyan">AI 搜索</a></li>
+</ul>
+
+<div class="cta">
+  <strong>还在挑？</strong><br/>
+  回到 <a href="../">AI Nav 首页</a> 可用模糊搜索跨 32 个分类、500+ 个工具检索（中英文 / 拼音 / 缩写 / 关键词容错），也可以查看 <a href="../blog/best-ai-writing-tools-2026.html">深度评测文章</a> 获取选型思路。
+</div>
+
+<footer>
+<p>本页由 AI Nav 编辑团队维护，收录 43 个AI 智能体 AI 工具。工具信息来自官方公开资料与团队实测，如发现信息过时或想推荐遗漏的工具，欢迎 <a href="../about.html#contact">联系我们</a>。</p>
+<p>© 2026 AI Nav · <a href="../">首页</a> · <a href="../about.html">关于我们</a> · <a href="../privacy.html">隐私政策</a></p>
+</footer>
+</div>
+
+<!-- 底部广告位 -->
+<div class="ad-slot">
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-6473783239192829"
+       data-ad-slot="0000000000"
+       data-ad-format="horizontal"
+       data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+</body>
+</html>
