@@ -11,6 +11,8 @@ Thumbs.db
 
 # 大图（截图本地留档，不推到 repo）
 preview*.png
+_shot-*.png
+_shot*.png
 
 # 临时调试脚本
 test-*.html
