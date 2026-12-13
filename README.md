@@ -6,12 +6,12 @@
 
 ## 特性
 
-- **533 个 AI 工具**（按 name+url+category 去重后），覆盖 **32 个分类**（聊天、写作、图像、视频、音频、代码、设计、Agent、开源模型、办公、搜索、浏览器、翻译、教育、数据分析、营销、3D/空间、世界模型、科研、会议、简历、播客、修图、PPT、数字人、输入法、游戏、健康、法律、金融、天气、垂直小众）
+- **532 个 AI 工具**（按 name+url+category 去重后），覆盖 **32 个分类**（聊天、写作、图像、视频、音频、代码、设计、Agent、开源模型、办公、搜索、浏览器、翻译、教育、数据分析、营销、3D/空间、世界模型、科研、会议、简历、播客、修图、PPT、数字人、输入法、游戏、健康、法律、金融、天气、垂直小众）
 - **Fuse.js 模糊搜索**：支持中文/拼音/缩写/同义词容错，4 字段加权（name 0.55 / tags 0.30 / desc 0.10 / category 0.05）
 - **分类筛选**：右侧 sidebar（桌面端）/ 顶部横排 sticky（移动端），同一 DOM 自适应
 - **URL 分享搜索结果**：`?q=xxx`
 - **/ 快捷键聚焦搜索** · **ESC 清空**
-- **i18n 中英双语**：右上角「中 / EN」切换；首次访问按浏览器语言自动加载；533 个工具的 desc 全部双语；支持 `?lang=zh|en` URL 参数强制指定
+- **i18n 中英双语**：右上角「中 / EN」切换；首次访问按浏览器语言自动加载；532 个工具的 desc 全部双语；支持 `?lang=zh|en` URL 参数强制指定
 - **暗色科技感主题**（青-靛-紫渐变），玻璃拟态，0 第三方运行时依赖（仅 jsDelivr CDN 加载 Fuse.js）
 - **响应式**：桌面 1480px 容器 / 平板 900px 切换 / 手机 480px 单列
 - **零构建** · 零后端 · 0 JS 框架 · 加载即用
@@ -27,7 +27,7 @@ ai-nav/
 ├── styles.css        # 主题 + 布局 + 移动端适配
 ├── i18n.js           # 中英字典 + 32 分类翻译 + 自动检测
 ├── app.js            # 渲染 + 搜索 + 分类筛选 + langchange 监听
-├── data.js           # 533 工具 + 32 分类（每条含 desc + descEn）
+├── data.js           # 532 工具 + 32 分类（每条含 desc + descEn）
 ├── logo.svg          # 神经网络 logo
 ├── sitemap.xml       # 85 URL（首页 + about + privacy + 32 分类 + 50 工具）
 ├── robots.txt        # 允许全站收录
@@ -84,7 +84,7 @@ py -m http.server 8765
 ## 更新记录
 
 ### v24 · 2026-08-14 · AdSense 优化
-- **主页静态 SEO intro**（`index.html`）：在 `<main>` 顶部加 533 工具 / 32 分类介绍 + 8 个**编辑精选**工具链接（ChatGPT / Claude / Midjourney / Sora / Suno / Cursor / GitHub Copilot / Perplexity），JS 渲染前/后均可见
+- **主页静态 SEO intro**（`index.html`）：在 `<main>` 顶部加 532 工具 / 32 分类介绍 + 8 个**编辑精选**工具链接（ChatGPT / Claude / Midjourney / Sora / Suno / Cursor / GitHub Copilot / Perplexity），JS 渲染前/后均可见
 - **删除"广告位（AdSense 待激活）"占位文字**：避免 AdSense crawler 读出"广告未激活"负面信号；占位 div 保留为空，AdSense 激活后由 Auto Ads 自动填入
 - **app.js**：`renderSections()` 保留非 `.cat-section` 静态元素，JS 重渲染不覆盖 intro
 - **styles.css**：加 `.static-intro` / `.editor-picks` 样式（含移动端 600px 单列适配）
