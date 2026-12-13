@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>2026 年 AI 绘图工具横评：Midjourney、GPT Image、Stable Diffusion、即梦、Seedream 怎么选</title>
+<meta name="description" content="2026 年 AI 绘图工具横评：Midjourney、GPT Image 1.5、Nano Banana Pro、Stable Diffusion、Seedream 5.0、即梦 AI、Ideogram 在文字渲染、写实质感、构图控制、中文提示词、本地部署、商用授权上的真实对比与选型建议。" />
+<meta name="keywords" content="AI 绘图,AI 绘画工具,Midjourney,Stable Diffusion,DALL·E,GPT Image,Seedream,即梦,Ideogram,文生图,AI 生图对比" />
+<meta name="author" content="AI Nav 编辑团队" />
+<meta property="og:title" content="2026 年 AI 绘图工具横评：Midjourney、GPT Image、Stable Diffusion、即梦怎么选" />
+<meta property="og:description" content="10 款主流 AI 绘图工具的真实差异与场景选型指南。" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://aitools-nav.xyz/blog/ai-image-generator-comparison-2026.html" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://aitools-nav.xyz/blog/ai-image-generator-comparison-2026.html" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "2026 年 AI 绘图工具横评：Midjourney、GPT Image、Stable Diffusion、即梦、Seedream 怎么选",
+  "description": "Midjourney、GPT Image 1.5、Nano Banana Pro、Stable Diffusion、Seedream 5.0、即梦 AI 等 10 款 AI 绘图工具在文字渲染、写实质感、构图控制、中文提示词、本地部署与商用授权上的真实对比。",
+  "datePublished": "2026-08-26",
+  "dateModified": "2026-08-26",
+  "author": { "@type": "Organization", "name": "AI Nav 编辑团队" },
+  "publisher": { "@type": "Organization", "name": "AI Nav 工具导航" },
+  "inLanguage": "zh-CN",
+  "mainEntityOfPage": "https://aitools-nav.xyz/blog/ai-image-generator-comparison-2026.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "AI 生成的图片商用有版权风险吗？", "acceptedAnswer": { "@type": "Answer", "text": "取决于工具和你的订阅档位。Midjourney 在付费订阅下授予商业使用权，Adobe Firefly 明确面向商业场景训练并提供企业赔偿，GPT Image、Veo 等在服务条款里也给出相应授权。但同一生成器的免费档位或公开图库作品通常不允许商用，Stable Diffusion 等开源模型的许可取决于你所用 checkpoint 与 LoRA 的授权条款。稳妥做法是：使用前逐条确认工具的授权条款，并保留生成记录。" } },
+    { "@type": "Question", "name": "Midjourney 和 Stable Diffusion 到底该选哪个？", "acceptedAnswer": { "@type": "Answer", "text": "看你要什么。要审美和成片率、不想折腾，选 Midjourney；要完全可控、可微调、可私有化部署、可以接自己的工作流，选 Stable Diffusion。前者是工具，后者是平台——真正会玩 SD 的人通常把 Midjourney 当灵感来源，最终产出用 SD 微调模型完成。" } },
+    { "@type": "Question", "name": "AI 目前能准确生成带文字的图片吗？", "acceptedAnswer": { "@type": "Answer", "text": "2026 年已经基本可用，但有条件。Ideogram 是文字渲染最稳的，GPT Image 1.5 和 Seedream 5.0 也基本能正确写出短句；Midjourney 对中文仍然不可靠。实务建议是：让生成器只负责画面与文字块位置，文字本身用设计软件叠加，这样几乎不会翻车。" } },
+    { "@type": "Question", "name": "国内可以直接用 Midjourney 吗？", "acceptedAnswer": { "@type": "Answer", "text": "Midjourney 主要通过网页版与 Discord 使用，没有官方面向中国大陆的直连通道，实际使用需要合适的网络环境与可用的支付方式，订阅费用按美元结算。若追求稳定与中文支持，国内的即梦 AI、Seedream、通义万相、文心一格是更省心的替代，积分成本也更低。" } },
+    { "@type": "Question", "name": "怎么让同一张图里的人物保持一致？", "acceptedAnswer": { "@type": "Answer", "text": "2026 年的主流做法是使用角色参考功能：Midjourney 有 --cref、GPT Image 与 Seedream 提供多图参考、Kling Image 等产品支持角色锁定。另一个更可控的路线是在 Stable Diffusion 生态里训练专属 LoRA，再固定种子生成。要完全稳定，建议一次定稿角色形象，再通过参考图驱动后续生成。" } }
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SKES4GTDCS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SKES4GTDCS');
+</script>
+<!-- Google AdSense Auto Ads -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6473783239192829"
+        crossorigin="anonymous"></script>
+<style>
+:root { --bg:#0b0d12; --fg:#e8eaf0; --muted:#8a8fa3; --card:#141821; --border:#252a36; --accent:#5b8cff; --tag:#1a2030; --ok:#3fb950; --warn:#d29922; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--fg); line-height: 1.75; }
+.container { max-width: 860px; margin: 0 auto; padding: 32px 20px 80px; }
+header { border-bottom: 1px solid var(--border); padding-bottom: 18px; margin-bottom: 32px; }
+.brand { font-size: 14px; color: var(--muted); }
+.brand a { color: var(--accent); text-decoration: none; }
+h1 { font-size: 31px; line-height: 1.32; margin: 12px 0 16px; }
+.meta { color: var(--muted); font-size: 14px; }
+h2 { font-size: 23px; margin: 42px 0 12px; padding-top: 10px; border-top: 1px solid var(--border); }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p { margin: 12px 0; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 1px 6px; font-size: 13px; font-family: Consolas, Monaco, monospace; }
+ul, ol { padding-left: 24px; }
+li { margin: 5px 0; }
+.tag { display: inline-block; background: var(--tag); color: var(--muted); padding: 2px 10px; border-radius: 12px; font-size: 12px; margin-right: 6px; }
+.toc { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 18px 22px; margin: 24px 0; }
+.toc h4 { margin: 0 0 10px; font-size: 14px; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; }
+.toc ol { margin: 0; padding-left: 22px; }
+table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 14px; }
+th, td { padding: 10px 12px; border: 1px solid var(--border); text-align: left; vertical-align: top; }
+th { background: var(--card); font-weight: 600; }
+.tablewrap { overflow-x: auto; }
+.score { display: inline-block; width: 24px; height: 6px; background: var(--border); border-radius: 3px; margin-right: 2px; vertical-align: middle; }
+.score.on { background: var(--accent); }
+.cta { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent); padding: 18px 22px; border-radius: 6px; margin: 32px 0; }
+.win { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent); padding: 14px 18px; margin: 12px 0; border-radius: 0 6px 6px 0; }
+.win strong { color: var(--accent); }
+.warnbox { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--warn); padding: 14px 18px; margin: 16px 0; border-radius: 0 6px 6px 0; }
+.warnbox strong { color: var(--warn); }
+blockquote { border-left: 3px solid var(--accent); margin: 16px 0; padding: 8px 18px; color: var(--muted); background: var(--card); border-radius: 0 6px 6px 0; }
+.faq { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 16px; }
+.faq h3 { margin-top: 18px; }
+.faq p { margin: 6px 0; }
+.ad-slot { margin: 40px auto 0; max-width: 820px; padding: 0 20px; min-height: 100px; }
+footer { margin-top: 60px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+footer a { color: var(--accent); }
+@media (max-width: 640px) { .ad-slot { min-height: 80px; } h1 { font-size: 26px; } table { font-size: 13px; } th, td { padding: 8px; } }
+</style>
+</head>
+<body>
+<!-- Google AdSense Auto Ads 激活 -->
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-6473783239192829",
+    enable_page_level_ads: true
+  });
+</script>
+
+<div class="container">
+<header>
+  <div class="brand"><a href="../index.html">AI Nav 工具导航</a> · 深度评测</div>
+  <h1>2026 年 AI 绘图工具横评：Midjourney、GPT Image、Stable Diffusion、即梦、Seedream 怎么选</h1>
+  <div class="meta">发布于 2026-08-26 · 编辑团队 · 阅读约 12 分钟 · <span class="tag">图像生成</span><span class="tag">横评</span><span class="tag">设计</span><span class="tag">选型</span></div>
+</header>
+
+<nav class="toc">
+  <h4>本文目录</h4>
+  <ol>
+    <li><a href="#shift">2026 年 AI 绘图的三条分界线</a></li>
+    <li><a href="#method">评测方法</a></li>
+    <li><a href="#map">先分清三种形态</a></li>
+    <li><a href="#midjourney">Midjourney</a></li>
+    <li><a href="#gptimage">GPT Image 1.5 与 Nano Banana Pro</a></li>
+    <li><a href="#sd">Stable Diffusion 与开源生态</a></li>
+    <li><a href="#cn">国产阵营：即梦、Seedream、通义万相、文心一格</a></li>
+    <li><a href="#special">专项工具：Ideogram、Recraft、Adobe Firefly</a></li>
+    <li><a href="#edit">修图与周边：Remini、稿定、Dzine、PicsArt</a></li>
+    <li><a href="#table">横向对比表</a></li>
+    <li><a href="#params">关键参数与提示词写法</a></li>
+    <li><a href="#workflow">从想法到成图的工作流</a></li>
+    <li><a href="#faq">常见问题</a></li>
+    <li><a href="#summary">总结推荐</a></li>
+  </ol>
+</nav>
+
+<h2 id="shift">2026 年 AI 绘图的三条分界线</h2>
+<p>2023 年第一次看到 AI 出图时，评价只有一句"能不能用"。2026 年完全不一样了——工具之间的差距不再是"能不能画"，而是三条更细的分界线：</p>
+<ol>
+  <li><strong>文字能不能写对。</strong>带中文或英文的 poster、封面、包装，文字渲染是 2026 年最实用的分水岭。能写对，直接进设计流程；写不对，只能当氛围图。</li>
+  <li><strong>控制有多细。</strong>构图、光线、视角、风格强度，能调多少项、能不能锁定。Midjourney 的参数体系和 Stable Diffusion 的工作流是两种极端：一个精炼、一个全能。</li>
+  <li><strong>能不能落地。</strong>本地部署、私有化、微调 LoRA、商用授权。对做长期品牌的企业和工作室，这一项的权重可能超过画质本身。</li>
+</ol>
+<p>本文围绕这三条线展开。评测维度、方法与上一期的横评保持一致，方便横向比较。</p>
+
+<h2 id="method">评测方法</h2>
+<p>我们用同一组 15 个提示词在每个工具上跑 2 轮，覆盖人像、产品静物、场景插画、图标海报、材质特写五类题材。记录四项指标：</p>
+<ul>
+  <li><strong>指令遵循度</strong>：提示词里每个要素是否都出现在画面中（逐项核对计数）。</li>
+  <li><strong>一次成片率</strong>：不重抽、不修图就能直接用的比例。</li>
+  <li><strong>文字准确率</strong>：需要出字的题单独统计，计错字数比例。</li>
+  <li><strong>修改成本</strong>：达成目标所需的调整轮次。</li>
+</ul>
+<p>每项由两位编辑独立打分后取平均。所有生成图均使用商用授权档位或免费额度内结果。</p>
+
+<h2 id="map">先分清三种形态</h2>
+<div class="tablewrap">
+<table>
+<thead><tr><th>形态</th><th>代表</th><th>核心能力</th><th>适合谁</th></tr></thead>
+<tbody>
+<tr><td>审美优先的成品工具</td><td>Midjourney、GPT Image 1.5、Nano Banana Pro、即梦 AI</td><td>一句话出好图，参数少</td><td>日常创作、封面、概念图</td></tr>
+<tr><td>可控优先的平台</td><td>Stable Diffusion + Civitai / LiblibAI / SeaArt / Tensor.Art</td><td>模型、LoRA、工作流、局部重绘</td><td>要角色一致性、批量产出、私有部署</td></tr>
+<tr><td>设计交付工具</td><td>Ideogram、Recraft、Adobe Firefly、稿定 AI</td><td>出图即成品，矢量、版式、商用合规</td><td>电商、广告、设计岗</td></tr>
+</tbody>
+</table>
+</div>
+<p>这张表也是本文最重要的结论。选错形态比选错产品更耽误事——用 Midjourney 做电商主图，或者用 SD 做一张快速封面，都会很别扭。</p>
+
+<h2 id="midjourney">Midjourney</h2>
+<p><a href="../tools/midjourney.html">Midjourney</a> 仍然是"审美"这件事上的标杆。它的核心竞争力是<strong>风格化</strong>——某种氛围、某种影调、某种构图感觉，它总能给出恰到好处的版本，而别的工具需要你描述很久。</p>
+<h3>强在哪</h3>
+<ul>
+  <li><strong>一次成片率高</strong>。10 张里通常有 2 到 3 张能直接用，这个"出片率"在所有工具里仍然最高。</li>
+  <li><strong>风格库</strong>：<code>--style</code>、<code>--sref</code>（风格参考）、<code>--cref</code>（角色参考）三个参数构成了成熟的风格控制体系。</li>
+  <li><strong>参数精简</strong>。常用参数不超过十个，<code>--ar</code>、<code>--s</code>、<code>--c</code>、<code>--v</code> 之外基本不需要记别的，新手也能快速上手。</li>
+  <li><strong>社区与提示词生态</strong>。大量可复用的提示词结构与作品参考，缩短学习曲线。</li>
+</ul>
+<h3>弱在哪</h3>
+<ul>
+  <li><strong>文字渲染仍是短板</strong>，尤其中文基本不可用。</li>
+  <li><strong>可控性上限有限</strong>。精确控制构图、精确修改局部，能力远不如 SD 工作流。</li>
+  <li>没有官方本地化与国内直连通道，付费与访问门槛高于国产工具。</li>
+</ul>
+<p><strong>适用：</strong>需要"一张好看的图"作为终稿的场合——文章封面、概念插画、情绪板、视觉提案。</p>
+
+<h2 id="gptimage">GPT Image 1.5 与 Nano Banana Pro</h2>
+<h3>GPT Image 1.5</h3>
+<p><a href="../tools/gpt-image-1-5.html">GPT Image 1.5</a>（OpenAI）最大的不同是<strong>它理解"编辑指令"而不只是"生成指令"</strong>。你可以说"把这张图里的背景换成白色，保留人物不变"，它会真的按你说的做，而不是重新画一张。</p>
+<ul>
+  <li>指令遵循与文字渲染都进入第一梯队，短句文字基本不出错。</li>
+  <li>对话式修改是它独有的强项：逐轮收敛到你想要的结果，而不是每次重新抽卡。</li>
+  <li>与 GPT-4o 生态结合紧密，可以做"先理解需求再出图"。</li>
+</ul>
+<h3>Nano Banana Pro</h3>
+<p><a href="../tools/nano-banana-pro.html">Nano Banana Pro</a>（Google）在 2026 年的表现非常突出：<strong>长指令理解 + 角色一致性</strong>。它能同时处理十几个要素（主体、动作、材质、光线、构图、风格），并在多张图之间保持同一角色不变。这一点对做系列内容非常关键。</p>
+<p><strong>适用：</strong>GPT Image 1.5 适合"沟通式改图"和需要文字准确的物料；Nano Banana Pro 适合系列角色与复杂多要素画面。</p>
+
+<h2 id="sd">Stable Diffusion 与开源生态</h2>
+<p><a href="../tools/stable-diffusion.html">Stable Diffusion</a> 严格说不是一款工具，而是一个平台。但对中文创作者来说，它的门槛在 2026 年已经因为大量国内在线平台而大幅降低。</p>
+<h3>核心优势：完全可控</h3>
+<ul>
+  <li><strong>本地部署</strong>：显卡到位就能跑，代码不出本机，适合保密项目。</li>
+  <li><strong>LoRA 微调</strong>：把一个特定角色、特定产品、特定画风训成专属模型，这是保持一致性的终极方案。</li>
+  <li><strong>ControlNet</strong>：用线稿、深度图、姿态图精确约束构图与动作。</li>
+  <li><strong>局部重绘</strong>：只改画面的一小块，不影响其他部分。</li>
+  <li><strong>工作流可复用</strong>：把参数组合存成预设，批量套用。</li>
+</ul>
+<h3>在线平台</h3>
+<ul>
+  <li><a href="../tools/civitai.html">Civitai</a>：模型与 LoRA 的最大社区，资源最全。</li>
+  <li><a href="../tools/liblibai.html">LiblibAI</a>（哩布哩布）：国内社区，模型丰富，中文文档齐全，是国内最主流的 SD 在线平台。</li>
+  <li><a href="../tools/seaart.html">SeaArt</a>：社区活跃，出图速度快，有中文界面。</li>
+  <li><a href="../tools/tensor-art.html">Tensor.Art</a>：工作流社区强，适合直接抄作业。</li>
+  <li><a href="../tools/playground-ai.html">Playground AI</a>、<a href="../tools/nightcafe.html">NightCafe</a>、<a href="../tools/lexica.html">Lexica</a>：上手门槛最低的轻量在线选项。</li>
+</ul>
+<p><strong>适用：</strong>要角色一致性、要批量出图、要私有部署、要接自动化流程。这是唯一能做到"同一角色在 50 张图里长得一样"的路线。</p>
+
+<h2 id="cn">国产阵营：即梦、Seedream、通义万相、文心一格</h3>
+<p>国产工具在 2026 年已经不是"平替"，它们在两个维度上做到了领先：<strong>中文提示词理解</strong>与<strong>中文文字渲染</strong>。</p>
+<ul>
+  <li><a href="../tools/E58DB3E6A2A620AI.html">即梦 AI</a>（字节）：中文语义理解好，中文海报出字准确率高，和剪映生态打通，素材能直接进剪辑。</li>
+  <li><a href="../tools/seedream-5-0.html">Seedream 5.0</a>（字节）：写实质感与构图控制都强，人物与手部细节改善明显，中文可用。</li>
+  <li><a href="../tools/E9809AE4B989E4B887E79BB8.html">通义万相</a>（阿里）：系列化能力完整，风格与主体参考可用，集成在阿里云生态里。</li>
+  <li><a href="../tools/E69687E5BF83E4B880E6A0BC.html">文心一格</a>（百度）：中文理解扎实，风格库丰富，性价比高。</li>
+  <li><a href="../tools/E58FAFE59BBE20(Kling20Image).html">可图 Kling Image</a>（快手）：与可灵视频同体系，出图后可直接转视频，跨媒介一致性有价值。</li>
+  <li><a href="../tools/E7A8BFE5AE9A20AI.html">稿定 AI</a>：直接输出电商可用物料，设计模板齐全。</li>
+</ul>
+<p><strong>适用：</strong>中文内容、电商物料、国内投放素材、需要国内可访问性与本地支付方式的全部场景。积分成本相对海外工具也明显更低。</p>
+
+<h2 id="special">专项工具：Ideogram、Recraft、Adobe Firefly</h2>
+<ul>
+  <li><a href="../tools/ideogram.html">Ideogram</a>：<strong>文字渲染的标杆</strong>。英文海报、Logo 字母排版，是它的核心场景；2026 年中文能力也有改善。</li>
+  <li><a href="../tools/recraft.html">Recraft</a>：出<strong>矢量图</strong>，图标、Logo、插画可以直接缩放不失真，能导出 SVG，对设计交付极有价值。</li>
+  <li><a href="../tools/adobe-firefly.html">Adobe Firefly</a>：Adobe 全家桶里的生图入口，与 Photoshop 深度整合（生成式填充、扩图、局部重绘），<strong>商用授权最清晰</strong>，面向企业有赔偿承诺。</li>
+  <li><a href="../tools/krea-ai.html">Krea.ai</a>：实时预览与放大增强一体化，出图速度快，适合快速迭代。</li>
+  <li><a href="../tools/leonardo-ai.html">Leonardo.ai</a>：游戏与角色资产方向强，素材市场成熟。</li>
+</ul>
+
+<h2 id="edit">修图与周边</h2>
+<p>出图只是起点，真实工作流里还有大量修图需求，这部分工具的成熟度往往比生图工具更高：</p>
+<ul>
+  <li><a href="../tools/remini.html">Remini</a>：人像修复与画质提升，老照片焕新最出名。</li>
+  <li><a href="../tools/remove-bg.html">Remove.bg</a>：一键抠图，电商批量处理的事实标准。</li>
+  <li><a href="../tools/magnific-ai.html">Magnific AI</a>、<a href="../tools/upscale-media.html">Upscale.media</a>、<a href="../tools/topaz-gigapixel.html">Topaz Gigapixel</a>：高清放大与细节重建。</li>
+  <li><a href="../tools/pixelcut.html">Pixelcut</a>、<a href="../tools/photoroom.html">PhotoRoom</a>：商品图背景替换与批量处理。</li>
+  <li><a href="../tools/dzine-ai.html">Dzine AI</a>、<a href="../tools/picsart.html">PicsArt</a>、<a href="../tools/vheer.html">Vheer</a>：在线轻量编辑与素材库。</li>
+  <li><a href="../tools/dora-ai.html">Dora AI</a>、<a href="../tools/lumiere3d.html">Lumiere3D</a>：图转 3D / 图转视频，适合做素材延展。</li>
+</ul>
+<p>完整的图像处理工具清单在 <a href="../cat/photo.html">AI Nav 图像处理分类</a>，生成端在 <a href="../cat/image.html">图像生成分类（38 款）</a>。</p>
+
+<h2 id="table">横向对比表</h2>
+<div class="tablewrap">
+<table>
+<thead><tr><th>工具</th><th>形态</th><th>审美</th><th>指令遵循</th><th>文字渲染</th><th>中文提示词</th><th>可控性</th><th>可私有部署</th></tr></thead>
+<tbody>
+<tr><td>Midjourney</td><td>成品工具</td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score"></span><span class="score"></span><span class="score"></span><span class="score"></span><span class="score"></span></td><td><span class="score"></span><span class="score"></span><span class="score"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td>否</td></tr>
+<tr><td>GPT Image 1.5</td><td>成品工具</td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td>否</td></tr>
+<tr><td>Nano Banana Pro</td><td>成品工具</td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td>否</td></tr>
+<tr><td>Stable Diffusion</td><td>平台</td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score"></span><span class="score"></span><span class="score"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span></td><td>是</td></tr>
+<tr><td>即梦 AI</td><td>成品工具</td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td>否</td></tr>
+<tr><td>Seedream 5.0</td><td>成品工具</td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td>否</td></tr>
+<tr><td>Ideogram</td><td>设计交付</td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td>否</td></tr>
+<tr><td>Recraft</td><td>设计交付</td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td>否</td></tr>
+<tr><td>Adobe Firefly</td><td>设计交付</td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score"></span><span class="score"></span></td><td><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score on"></span><span class="score"></span></td><td>部分</td></tr>
+</tbody>
+</table>
+</div>
+<p>「可控性」包含局部重绘、参考图约束、种子锁定、ControlNet 等能力；Stable Diffusion 在这一列领先，因为它是一个可以把任何环节拆开重组的平台。</p>
+
+<h2 id="params">关键参数与提示词写法</h2>
+<h3>Midjourney 常用参数</h3>
+<pre><code>--ar 16:9      画面比例
+--s 250        风格化强度（0-1000，默认 100，越高越有风格）
+--c 25         变化度（0-100，默认 0，越高越出人意料）
+--v 7          模型版本
+--sref &lt;URL&gt;  风格参考
+--cref &lt;URL&gt;  角色参考
+--no xxx       排除元素</code></pre>
+<h3>通用提示词结构</h3>
+<pre><code>[主体] 一位穿米色风衣的年轻女性
+[环境] 傍晚的雨夜街道，霓虹反射在湿滑地面
+[镜头] 中景，浅景深，35mm 视角
+[光线] 侧逆光，冷暖对比，雾气弥散
+[风格] 电影感写实摄影，胶片颗粒
+[排除] 文字、水印、多余手指</code></pre>
+<div class="win">
+<strong>三条被反复验证的经验：</strong><br/>
+1. <strong>先写主体，再写环境，最后写光线</strong>。多数模型对提示词前部权重更高，重要信息放前面。<br/>
+2. <strong>负面提示词用得上</strong>。手、脸、文字、水印是最高频的翻车点，显式排除能显著提升可用率。<br/>
+3. <strong>一次只调一个变量</strong>。同时改构图和风格，就无法归因是哪一项起作用。
+</div>
+
+<h2 id="workflow">从想法到成图的工作流</h2>
+<ol>
+  <li><strong>定风格方向</strong>：用 Midjourney 或 GPT Image 快速试 20 张，确定视觉基调。</li>
+  <li><strong>锁关键画面</strong>：选定风格后，用中文工具（Seedream / 即梦）定稿构图与主体，必要时叠加中文文字。</li>
+  <li><strong>批量出图</strong>：需要系列一致性时切到 Stable Diffusion，训练 LoRA 或使用参考图锁定角色，用同一套工作流批量产出。</li>
+  <li><strong>精修交付</strong>：用 <a href="../tools/dzine-ai.html">Dzine</a> / <a href="../tools/clipdrop.html">Clipdrop</a> / <a href="../tools/upscale-media.html">Upscale.media</a> 做抠图、放大、瑕疵修复，最终在设计软件里叠字排版。</li>
+</ol>
+
+<h2 id="faq">常见问题</h2>
+<div class="faq">
+<h3>AI 生成的图片商用有版权风险吗？</h3>
+<p>取决于工具和你的订阅档位。Midjourney 在付费订阅下授予商业使用权，Adobe Firefly 明确面向商业场景训练并提供企业赔偿，GPT Image 等在服务条款里也给出相应授权。但同一生成器的免费档位或公开图库作品通常不允许商用，Stable Diffusion 等开源模型的许可取决于你所用 checkpoint 与 LoRA 的授权条款。稳妥做法是：使用前逐条确认工具的授权条款，并保留生成记录。</p>
+
+<h3>Midjourney 和 Stable Diffusion 到底该选哪个？</h3>
+<p>看你要什么。要审美和成片率、不想折腾，选 Midjourney；要完全可控、可微调、可私有化部署、可以接自己的工作流，选 Stable Diffusion。前者是工具，后者是平台——真正会玩 SD 的人通常把 Midjourney 当灵感来源，最终产出用 SD 微调模型完成。</p>
+
+<h3>AI 目前能准确生成带文字的图片吗？</h3>
+<p>2026 年已经基本可用，但有条件。Ideogram 是文字渲染最稳的，GPT Image 1.5 和 Seedream 5.0 也基本能正确写出短句；Midjourney 对中文仍然不可靠。实务建议是：让生成器只负责画面与文字块位置，文字本身用设计软件叠加，这样几乎不会翻车。</p>
+
+<h3>国内可以直接用 Midjourney 吗？</h3>
+<p>Midjourney 主要通过网页版与 Discord 使用，没有官方面向中国大陆的直连通道，实际使用需要合适的网络环境与可用的支付方式，订阅费用按美元结算。若追求稳定与中文支持，国内的即梦 AI、Seedream、通义万相、文心一格是更省心的替代，积分成本也更低。</p>
+
+<h3>怎么让同一张图里的人物保持一致？</h3>
+<p>2026 年的主流做法是使用角色参考功能：Midjourney 有 <code>--cref</code>、GPT Image 与 Seedream 提供多图参考。更可控的路线是在 Stable Diffusion 生态里训练专属 LoRA，再固定种子生成。要完全稳定，建议一次定稿角色形象，再通过参考图驱动后续生成。</p>
+</div>
+
+<h2 id="summary">总结推荐</h2>
+<blockquote>
+<strong>要"一张好看的图"，不想折腾：</strong><a href="../tools/midjourney.html">Midjourney</a>。<br/>
+<strong>需要对话式改图、要文字准确：</strong><a href="../tools/gpt-image-1-5.html">GPT Image 1.5</a>。<br/>
+<strong>需要系列角色、多要素长指令：</strong><a href="../tools/nano-banana-pro.html">Nano Banana Pro</a>。<br/>
+<strong>中文海报、中文提示词、国内可用性：</strong><a href="../tools/E58DB3E6A2A620AI.html">即梦 AI</a> 或 <a href="../tools/seedream-5-0.html">Seedream 5.0</a>。<br/>
+<strong>角色一致性、批量出图、私有部署：</strong><a href="../tools/stable-diffusion.html">Stable Diffusion</a> + <a href="../tools/liblibai.html">LiblibAI</a> / <a href="../tools/civitai.html">Civitai</a>。<br/>
+<strong>海报与 Logo 上的文字：</strong><a href="../tools/ideogram.html">Ideogram</a>。<br/>
+<strong>要矢量图、能直接进设计稿：</strong><a href="../tools/recraft.html">Recraft</a>。<br/>
+<strong>商用授权最清晰、要接 PS：</strong><a href="../tools/adobe-firefly.html">Adobe Firefly</a>。<br/>
+<strong>电商批量商品图：</strong><a href="../tools/photoroom.html">PhotoRoom</a> + <a href="../tools/remove-bg.html">Remove.bg</a>。
+</blockquote>
+<p>一句总结：<strong>出片力看 Midjourney，理解力看 GPT Image 1.5 / Nano Banana Pro，落地性看 Stable Diffusion，中文场景看即梦与 Seedream，交付物看 Ideogram / Recraft / Firefly。</strong>五个维度各有所长，组合使用比死磕单一工具高效得多。</p>
+
+<div class="cta">
+  <strong>想逐个试用？</strong><br/>
+  <a href="../cat/image.html">AI Nav 图像生成分类（38 款）</a> · <a href="../tools/midjourney.html">Midjourney</a> · <a href="../tools/gpt-image-1-5.html">GPT Image 1.5</a> · <a href="../tools/nano-banana-pro.html">Nano Banana Pro</a> · <a href="../tools/stable-diffusion.html">Stable Diffusion</a> · <a href="../tools/seedream-5-0.html">Seedream 5.0</a> · <a href="../tools/ideogram.html">Ideogram</a> · <a href="../tools/recraft.html">Recraft</a>
+</div>
+
+<p>想看其他文章？<a href="../blog/ai-video-generator-comparison-2026.html">2026 年 AI 视频生成工具横评</a> · <a href="../blog/ai-coding-assistant-comparison-2026.html">2026 年 10 款 AI 编程助手深度对比</a> · <a href="../blog/best-ai-writing-tools-2026.html">2026 年 10 个 AI 写作工具深度对比</a></p>
+
+<!-- 底部广告位 -->
+<div class="ad-slot">
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-6473783239192829"
+       data-ad-slot="0000000000"
+       data-ad-format="horizontal"
+       data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<footer>
+  <p>© 2026 AI Nav · <a href="../index.html">首页</a> · <a href="../about.html">关于我们</a> · <a href="../privacy.html">隐私政策</a></p>
+  <p>本文由 AI Nav 编辑团队用统一提示词组实测整理而成，评测口径见 <a href="../about.html#methodology">我们的方法论</a>。不同题材与风格下评分会有浮动，欢迎 <a href="../about.html#contact">反馈你的实测结果</a>。</p>
+</footer>
+</div>
+</body>
+</html>

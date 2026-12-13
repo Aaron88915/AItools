@@ -60,6 +60,16 @@ const CAT_CONTENT = {
   niche: { features: ['垂直领域专业能力', '细分场景深度优化', '专业数据集成', '行业工作流适配'], scenarios: ['特定行业 AI 应用', '小众专业需求', '定制化业务场景', '新场景探索'], pros: ['专业领域准确度更高', '更贴合实际工作流'], cons: ['用户量小，迭代慢', '通用性较弱'] },
 };
 
+/* ---------- 分类 → 相关深度文章 ---------- */
+const CAT_ARTICLES = {
+  code: [{ href: '../blog/ai-coding-assistant-comparison-2026.html', title: '2026 年 10 款 AI 编程助手深度对比：Cursor、Claude Code、Copilot、Windsurf、Codex 怎么选', desc: '从代码补全到全流程代理，10 款工具在代码库理解、跨文件重构、终端代理与成本上的真实差异' }],
+  video: [{ href: '../blog/ai-video-generator-comparison-2026.html', title: '2026 年 AI 视频生成工具横评：Sora、Runway、可灵、Veo、Seedance 怎么选', desc: '10 款主流视频生成工具在画面质量、可用率、音画同步与成本上的实测对比' }],
+  image: [{ href: '../blog/ai-image-generator-comparison-2026.html', title: '2026 年 AI 绘图工具横评：Midjourney、GPT Image、Stable Diffusion、即梦、Seedream 怎么选', desc: '审美、指令遵循、文字渲染、中文提示词、私有部署五个维度的横向评测' }],
+  writing: [{ href: '../blog/best-ai-writing-tools-2026.html', title: '2026 年最值得关注的 10 个 AI 写作工具深度对比', desc: '长文连贯性、风格控制、中文适配、事实查证与定价的真实差异' }],
+  chat: [{ href: '../blog/chatgpt-vs-claude-vs-gemini.html', title: 'ChatGPT vs Claude vs Gemini 真实使用体验对比（2026）', desc: '中文写作、代码能力、上下文、价格等 8 个维度的实测对比' }],
+};
+const DEFAULT_ARTICLES = [{ href: '../blog/free-ai-tools-list.html', title: '2026 年免费 AI 工具推荐清单（实测好用）', desc: '真正可用的免费档位、实际限制与不推荐的理由' }];
+
 /* ---------- 工具函数 ---------- */
 function slugify(name) {
   if (/^[\x00-\x7F]+$/.test(name)) {
@@ -98,6 +108,8 @@ for (const cat of CATEGORIES) {
   const prosItems = cc.pros.map(p => `<li>${esc(p)}</li>`).join('');
   const consItems = cc.cons.map(c => `<li>${esc(c)}</li>`).join('');
   const relatedItems = related.map(c => `<li><a href="./${c.id}.html" class="cyan">${esc(c.name)}</a></li>`).join('');
+  const catArticles = CAT_ARTICLES[id] || DEFAULT_ARTICLES;
+  const articleItems = catArticles.map(a => `<li><a href="${a.href}" class="cyan">${esc(a.title)}</a><br/><span class="muted">${esc(a.desc)}</span></li>`).join('\n');
 
   // FAQ 自动生成（基于分类 + 工具数 + 场景）
   const faqs = [
@@ -130,7 +142,7 @@ for (const cat of CATEGORIES) {
 <meta property="og:url" content="https://aitools-nav.xyz/cat/${id}.html" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://aitools-nav.xyz/cat/${id}.html" />
-<link rel="icon" type="image/svg+xml" href="../logo.svg?v=29">
+<link rel="icon" type="image/svg+xml" href="../logo.svg?v=30">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SKES4GTDCS"></script>
 <script>
@@ -245,6 +257,11 @@ ${toolItems}
 
 <h2>常见问题</h2>
 ${faqItems}
+
+<h2>相关深度文章</h2>
+<ul class="rel-list">
+${articleItems}
+</ul>
 
 <h2>相关分类</h2>
 <ul class="rel-list">

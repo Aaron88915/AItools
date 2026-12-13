@@ -48,6 +48,9 @@ const files = [
   'blog/best-ai-writing-tools-2026.html',
   'blog/free-ai-tools-list.html',
   'blog/chatgpt-vs-claude-vs-gemini.html',
+  'blog/ai-coding-assistant-comparison-2026.html',
+  'blog/ai-video-generator-comparison-2026.html',
+  'blog/ai-image-generator-comparison-2026.html',
 ];
 
 for (const f of files) {

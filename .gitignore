@@ -23,6 +23,10 @@ debug*.html
 frame-*.html
 preview-*.html
 
+# v30 一次性脚本归档（非幂等，保留本地但不入库）
+_scripts/_deprecated/
+_scripts/archive-once-scripts.js
+
 # 部署包
 ai-nav-v*.zip
 ai-nav-v*-seo.zip

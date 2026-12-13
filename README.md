@@ -29,8 +29,10 @@ ai-nav/
 ├── app.js            # 渲染 + 搜索 + 分类筛选 + langchange 监听
 ├── data.js           # 532 工具 + 32 分类（每条含 desc + descEn）
 ├── cat/              # 32 个分类独立页（/cat/<id>.html）
+├── tools/            # 532 个工具独立详情页（/tools/<slug>.html）
+├── blog/             # 6 篇深度评测文章（含 Article / FAQ 结构化数据）
 ├── logo.svg          # 神经网络 logo
-├── sitemap.xml       # 85 URL（首页 + about + privacy + 32 分类 + 50 工具）
+├── sitemap.xml       # 573 URL（首页 + about + privacy + 32 分类 + 532 工具 + 6 篇文章）
 ├── robots.txt        # 允许全站收录
 ├── CNAME             # aitools-nav.xyz
 ├── README.md
@@ -68,14 +70,16 @@ py -m http.server 8765
 - about / privacy 全文翻译 → 改 `i18n.js` 对应 key + `about.html` / `privacy.html` 加 `data-i18n` 属性
 
 ### 改完 push
-- 给 `index.html` / `styles.css` / `app.js` / `data.js` / `i18n.js` / `about.html` / `privacy.html` 里的 `?v=N` 升个号（当前 v15）
+- 给 `index.html` / `styles.css` / `app.js` / `data.js` / `i18n.js` / `about.html` / `privacy.html` / `cat/*.html` 里的 `?v=N` 升个号（当前 v30）
+- 批量升号用 `node _scripts/bump-version.js`；改完跑 `node _scripts/final-check.js` + `node _scripts/check-links.js` 自检
 - commit + push，等 1-2 分钟 GitHub Pages 部署
 
 ## SEO
 
-- `sitemap.xml`：自动包含首页 + about + privacy + 32 分类 + 50 热门工具搜索 URL
+- `sitemap.xml`：全量重建，包含首页 + about + privacy + 32 分类页 + 532 工具详情页 + 6 篇文章，共 573 个真实 URL（不含 `?cat=` / `?q=` 参数伪落地页）
 - `robots.txt`：允许全站收录，指向 sitemap
-- `about.html` / `privacy.html`：双语静态页，提升 SEO + AdSense 审核必需要求
+- `about.html` / `privacy.html`：双语静态页，含团队 / 评测方法论 / 内容审核流程 / 更新记录，提升 SEO + AdSense 审核必需要求
+- 6 篇文章均带 `Article` + `FAQPage` JSON-LD 结构化数据，正文内链到分类页与工具详情页
 - 提交到 Google Search Console / 百度站长平台 后，收录速度会快很多
 
 ## 致谢
@@ -83,6 +87,20 @@ py -m http.server 8765
 数据收录自互联网公开信息。工具归各自作者所有。本站仅作导航整理，不对第三方服务承担责任。
 
 ## 更新记录
+
+### v30 · 2026-08-26 · 深度内容扩充
+- **新增 3 篇深度横评文章**（共 1.4 万字）：
+  - `blog/ai-coding-assistant-comparison-2026.html` —— 10 款 AI 编程助手对比（Cursor / Claude Code / Copilot / Windsurf / Codex CLI / Gemini CLI / TRAE / Codeium / Aider / v0.dev）
+  - `blog/ai-video-generator-comparison-2026.html` —— 10 款 AI 视频生成工具横评（Sora 2 / Runway / 可灵 / Veo 3.1 / Seedance 2.0 / Luma / Vidu / PixVerse / Wan 2.6 / Hailuo）
+  - `blog/ai-image-generator-comparison-2026.html` —— 10 款 AI 绘图工具横评（Midjourney / GPT Image 1.5 / Nano Banana Pro / Stable Diffusion / 即梦 / Seedream / Ideogram / Recraft / Firefly）
+- **6 篇文章全部补 `Article` + `FAQPage` JSON-LD**（原有 3 篇也补上），便于富媒体结果与内容质量评估
+- **首页文章区扩到 6 篇**，并补 `aboutArticlesMeta*` 中英文案（英文模式显示 "5.3K chars · Coding" 等）
+- **分类页新增「相关深度文章」区块**：code / video / image / writing / chat 各自关联对应横评，其余分类关联免费工具清单
+- **修掉旧文章的 `?cat=xxx` 伪落地页内链**，改指向真实分类页 `../cat/<id>.html`
+- **about.html 更新记录扩到 7 条**并与 i18n.js 静态回退文案对齐
+- **版本号 v29 → v30**（index / about / privacy / 32 个分类页）
+- **sitemap 全量重建**：570 → **573 URL**，仍为 0 重复 / 0 带参数
+
 
 ### v24 · 2026-08-14 · AdSense 优化
 - **主页静态 SEO intro**（`index.html`）：在 `<main>` 顶部加 532 工具 / 32 分类介绍 + 8 个**编辑精选**工具链接（ChatGPT / Claude / Midjourney / Sora / Suno / Cursor / GitHub Copilot / Perplexity），JS 渲染前/后均可见
