@@ -8,7 +8,7 @@ const i18n = R('i18n.js');
 const about = R('about.html');
 const index = R('index.html');
 
-const keys = [...new Set([...i18n.matchAll(/aboutArticles(?:A|Meta)\d+|aboutUpdatesLi\d+/g)].map(x => x[0]))];
+const keys = [...new Set([...i18n.matchAll(/aboutArticles(?:A|Meta)\d+|homeArticles(?:A|Meta)\d+|aboutUpdatesLi\d+/g)].map(x => x[0]))];
 let bad = 0;
 
 console.log('--- key 定义与引用 ---');
@@ -41,13 +41,18 @@ console.log('--- 更新记录静态文案 vs i18n ---');
   cmpZh(m[1], m[2], m[1]);
 });
 
-console.log('--- 文章 meta 静态文案 vs i18n ---');
-[...index.matchAll(/data-i18n="(aboutArticlesMeta\d)">([^<]*)<\/span>/g)].forEach(m => {
+console.log('--- 首页文章 meta 静态文案 vs i18n ---');
+[...index.matchAll(/data-i18n="(homeArticlesMeta\d)">([^<]*)<\/span>/g)].forEach(m => {
   cmpZh(m[1], m[2], m[1]);
 });
 
-console.log('--- 文章标题静态文案 vs i18n ---');
-[...index.matchAll(/data-i18n="(aboutArticlesA\d)">([^<]*)<\/span>/g)].forEach(m => {
+console.log('--- 首页文章标题静态文案 vs i18n ---');
+[...index.matchAll(/data-i18n="(homeArticlesA\d)">([^<]*)<\/span>/g)].forEach(m => {
+  cmpZh(m[1], m[2], m[1]);
+});
+
+console.log('--- about 页文章标题静态文案 vs i18n ---');
+[...about.matchAll(/data-i18n="(aboutArticlesA\d)">([^<]*)<\/a>/g)].forEach(m => {
   cmpZh(m[1], m[2], m[1]);
 });
 

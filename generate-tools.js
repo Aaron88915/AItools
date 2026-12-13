@@ -547,10 +547,13 @@ CATEGORIES.forEach(c => catMap[c.id] = c);
 let count = 0;
 let errors = 0;
 const slugs = new Set();
+// 可选：node generate-tools.js <slug1> <slug2> 只重生成指定工具页（其余不动）
+const ONLY = process.argv.slice(2).filter(x => !x.startsWith('-'));
 
 for (const tool of TOOLS) {
+  const slug = slugify(tool.name);
+  if (ONLY.length && !ONLY.includes(slug)) { slugs.add(slug); continue; }
   try {
-    const slug = slugify(tool.name);
     if (slugs.has(slug)) {
       // slug 重复，加 -N 后缀
       let n = 2;
