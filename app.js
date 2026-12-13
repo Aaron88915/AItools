@@ -5,6 +5,7 @@
  * - 分类筛选 + / 快捷键
  * - i18n：分类名按当前语言渲染，desc 走 descEn，监听 langchange 重渲染
  * - v24: renderSections() 保留非 .cat-section 静态元素（编辑精选 intro 不被覆盖）
+ * - v27: 卡片主体跳 /tools/<slug>.html 详情页；↗ 图标直接开官网
  * - v26: 卡片右下加 "ⓘ" 详情图标，跳 /tools/<slug>.html（不破坏主点击行为）
  * ============================================================ */
 (function () {
@@ -146,23 +147,22 @@
   }
 
   // 渲染：单个工具卡
+  // v27: 卡片主体 → 工具详情页（先看详情，再由详情页跳官网）；ⓘ 图标 → 直接开官网
   function buildCard(t) {
     const a = document.createElement("a");
     a.className = "tool-card";
-    a.href = t.url;
-    a.target = "_blank";
-    a.rel = "noopener noreferrer";
+    // v27: 与 generate-tools.js 同步的 slug 计算
+    const slug = toolSlug(t.name);
+    a.href = "./tools/" + slug + ".html";
     a.dataset.name = t.name;
     a.dataset.category = t.category;
     // 根据当前语言选 desc（en 时优先用 descEn，回落到 desc）
     const desc = I18N.getLang() === "en" ? (t.descEn || t.desc || "") : (t.desc || "");
-    a.title = `${t.name} · ${desc}`;
-    // v26: 详情 slug（与 generate-tools.js 保持一致）
-    const slug = toolSlug(t.name);
+    a.title = `${t.name} · ${desc}（点击查看详细介绍）`;
     a.innerHTML = `
       <div class="tool-name">${escapeHTML(t.name)}</div>
       <div class="tool-desc">${escapeHTML(desc)}</div>
-      <span class="card-info" data-detail-slug="${escapeHTML(slug)}" title="查看 ${escapeHTML(t.name)} 详细介绍" aria-label="查看详情">ⓘ</span>
+      <span class="card-info" data-tool-url="${escapeHTML(t.url || "")}" title="直接访问 ${escapeHTML(t.name)} 官网" aria-label="访问官网">↗</span>
     `;
     return a;
   }
@@ -343,14 +343,14 @@
     });
   });
 
-  // v26: 卡片 ⓘ 详情图标 — 跳到 /tools/<slug>.html，阻止冒泡避免跳官网
+  // v27: 卡片 ↗ 图标 — 直接开官网（新标签），阻止冒泡避免触发详情页跳转
   document.addEventListener("click", (e) => {
     const info = e.target.closest && e.target.closest(".card-info");
     if (!info) return;
     e.preventDefault();
     e.stopPropagation();
-    const slug = info.dataset.detailSlug;
-    if (slug) window.location.href = "./tools/" + slug + ".html";
+    const u = info.dataset.toolUrl;
+    if (u) window.open(u, "_blank", "noopener,noreferrer");
   });
 
   // 首次渲染
